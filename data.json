@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source": "Florida DBPR, Division of Hotels & Restaurants — public inspection extracts (Districts 1 & 2)",
   "coverage": [
     "Miami-Dade",
@@ -8,7 +8,7 @@
     "Monroe"
   ],
   "filter": "Inspections citing Violation 36 — floors/walls/ceilings/attached equipment not properly constructed or clean, or rooms/equipment not properly vented.",
-  "count": 292,
+  "count": 293,
   "restaurants": [
     {
       "id": 1,
@@ -102,36 +102,6 @@
     },
     {
       "id": 4,
-      "name": "La Brasa Kendall",
-      "address": "10855 SW 72 ST UNIT 60, Miami, FL 33173",
-      "county": "Miami-Dade",
-      "lat": 25.701049,
-      "lng": -80.369044,
-      "totalViolations": 35,
-      "hpViolations": 8,
-      "v36Count": 3,
-      "disposition": "Call Back - Admin. complaint recommended",
-      "priority": "HOT",
-      "license": "2336597",
-      "latest_inspection": "09/30/2026",
-      "outreach_hook": "35 violations + 3x ceiling/vent (V36) + 8 high-priority + call back - admin. complaint recommended",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 3x.",
-          "severity": "High Priority",
-          "date": "09/30/2026",
-          "disposition": "Call Back - Admin. complaint recommended"
-        },
-        {
-          "description": "8 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/30/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 5,
       "name": "No1 Beijing Chinese Takeout Inc",
       "address": "3045 N FEDERAL HWY # 60A, Ft Lauderdale, FL 33306",
       "county": "Broward",
@@ -161,7 +131,7 @@
       ]
     },
     {
-      "id": 6,
+      "id": 5,
       "name": "Shawarma Xpress",
       "address": "9581 NW 41 ST, Doral, FL 33178",
       "county": "Miami-Dade",
@@ -191,7 +161,7 @@
       ]
     },
     {
-      "id": 7,
+      "id": 6,
       "name": "Caffe Di Notte",
       "address": "9793 SW 72 ST, Miami, FL 33173",
       "county": "Miami-Dade",
@@ -221,37 +191,7 @@
       ]
     },
     {
-      "id": 8,
-      "name": "Estacao Do Pao Bakery And Restaurant",
-      "address": "23269 STATE RD 7 STE 105 106 107, Boca Raton, FL 33428",
-      "county": "Palm Beach",
-      "lat": 26.330189,
-      "lng": -80.202992,
-      "totalViolations": 24,
-      "hpViolations": 10,
-      "v36Count": 1,
-      "disposition": "Administrative complaint recommended",
-      "priority": "HOT",
-      "license": "6022386",
-      "latest_inspection": "09/30/2026",
-      "outreach_hook": "24 violations + 1x ceiling/vent (V36) + 10 high-priority + administrative complaint recommended",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
-          "severity": "High Priority",
-          "date": "09/30/2026",
-          "disposition": "Administrative complaint recommended"
-        },
-        {
-          "description": "10 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/30/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 9,
+      "id": 7,
       "name": "Island Joe'S Cafe",
       "address": "4201 RAVENSWOOD RD, Fort Lauderdale, FL 33312",
       "county": "Broward",
@@ -281,37 +221,7 @@
       ]
     },
     {
-      "id": 10,
-      "name": "Armstrong Jazz House",
-      "address": "271 MIRACLE MILE, Coral Gables, FL 33134",
-      "county": "Miami-Dade",
-      "lat": 25.749816,
-      "lng": -80.260254,
-      "totalViolations": 37,
-      "hpViolations": 5,
-      "v36Count": 4,
-      "disposition": "Warning Issued",
-      "priority": "WARM",
-      "license": "2333481",
-      "latest_inspection": "09/25/2026",
-      "outreach_hook": "37 violations + 4x ceiling/vent (V36) + 5 high-priority + warning issued",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 4x.",
-          "severity": "High Priority",
-          "date": "09/25/2026",
-          "disposition": "Warning Issued"
-        },
-        {
-          "description": "5 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/25/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 11,
+      "id": 8,
       "name": "Mr Cachapa Hialeah",
       "address": "2085 W 76 ST, Hialeah, FL 33016",
       "county": "Miami-Dade",
@@ -341,7 +251,7 @@
       ]
     },
     {
-      "id": 12,
+      "id": 9,
       "name": "Habana 1900",
       "address": "8770 CORAL WAY, Miami, FL 33165",
       "county": "Miami-Dade",
@@ -371,7 +281,7 @@
       ]
     },
     {
-      "id": 13,
+      "id": 10,
       "name": "Chimba",
       "address": "2830 NE 2 AVE, Miami, FL 33137",
       "county": "Miami-Dade",
@@ -401,7 +311,7 @@
       ]
     },
     {
-      "id": 14,
+      "id": 11,
       "name": "Eagle Grill",
       "address": "4636 JOG RD, Greenacres, FL 33467",
       "county": "Palm Beach",
@@ -431,7 +341,7 @@
       ]
     },
     {
-      "id": 15,
+      "id": 12,
       "name": "South Garden Chinese Restaurant",
       "address": "10855 SW 72 ST UNIT 10, Miami, FL 33173",
       "county": "Miami-Dade",
@@ -461,7 +371,7 @@
       ]
     },
     {
-      "id": 16,
+      "id": 13,
       "name": "El Portal Maya Restaurant",
       "address": "6224 JOHNSON ST, Hollywood, FL 33024",
       "county": "Broward",
@@ -491,7 +401,7 @@
       ]
     },
     {
-      "id": 17,
+      "id": 14,
       "name": "El Gallego Spanish Food",
       "address": "7171-7173 SW 8 ST, Miami, FL 33144",
       "county": "Miami-Dade",
@@ -521,67 +431,7 @@
       ]
     },
     {
-      "id": 18,
-      "name": "Tootsies",
-      "address": "150 NW 183 ST, North Miami Beach, FL 33169",
-      "county": "Miami-Dade",
-      "lat": 25.942572,
-      "lng": -80.202745,
-      "totalViolations": 23,
-      "hpViolations": 8,
-      "v36Count": 1,
-      "disposition": "Warning Issued",
-      "priority": "HOT",
-      "license": "2330810",
-      "latest_inspection": "09/30/2026",
-      "outreach_hook": "23 violations + 1x ceiling/vent (V36) + 8 high-priority + warning issued",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
-          "severity": "High Priority",
-          "date": "09/30/2026",
-          "disposition": "Warning Issued"
-        },
-        {
-          "description": "8 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/30/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 19,
-      "name": "Bayview Diner",
-      "address": "2712 E OAKLAND PARK BLVD, Fort Lauderdale, FL 33306",
-      "county": "Broward",
-      "lat": 26.167188,
-      "lng": -80.110894,
-      "totalViolations": 17,
-      "hpViolations": 10,
-      "v36Count": 1,
-      "disposition": "Emergency order recommended",
-      "priority": "HOT",
-      "license": "1601239",
-      "latest_inspection": "09/28/2026",
-      "outreach_hook": "17 violations + 1x ceiling/vent (V36) + 10 high-priority + emergency order recommended",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": "Emergency order recommended"
-        },
-        {
-          "description": "10 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 20,
+      "id": 15,
       "name": "Piruw Grill",
       "address": "12562 SW 120 ST, Miami, FL 33186",
       "county": "Miami-Dade",
@@ -611,7 +461,7 @@
       ]
     },
     {
-      "id": 21,
+      "id": 16,
       "name": "Bonfire Mofongo House And Lounge",
       "address": "1704 NW 7 ST, Miami, FL 33125",
       "county": "Miami-Dade",
@@ -641,7 +491,7 @@
       ]
     },
     {
-      "id": 22,
+      "id": 17,
       "name": "Doma",
       "address": "35 NE 26 ST, Miami, FL 33137",
       "county": "Miami-Dade",
@@ -671,7 +521,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 18,
       "name": "Dandee Donut",
       "address": "3101 N STATE RD 7, Margate, FL 33063",
       "county": "Broward",
@@ -701,7 +551,7 @@
       ]
     },
     {
-      "id": 24,
+      "id": 19,
       "name": "Lucho'S Restaurant",
       "address": "5628 SW 102 AVENUE, Miami, FL 33173",
       "county": "Miami-Dade",
@@ -731,7 +581,7 @@
       ]
     },
     {
-      "id": 25,
+      "id": 20,
       "name": "Sushi Sake",
       "address": "15461 SW 137 AVENUE, Miami, FL 33177",
       "county": "Miami-Dade",
@@ -761,7 +611,37 @@
       ]
     },
     {
-      "id": 26,
+      "id": 21,
+      "name": "Basilico Ristorante At Doral",
+      "address": "10405 NW 41 ST, Doral, FL 33178",
+      "county": "Miami-Dade",
+      "lat": 25.811676,
+      "lng": -80.365848,
+      "totalViolations": 35,
+      "hpViolations": 3,
+      "v36Count": 9,
+      "disposition": "Warning Issued",
+      "priority": "WARM",
+      "license": "2328637",
+      "latest_inspection": "11/24/2026",
+      "outreach_hook": "35 violations + 9x ceiling/vent (V36) + 3 high-priority + warning issued",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 9x.",
+          "severity": "High Priority",
+          "date": "11/24/2026",
+          "disposition": "Warning Issued"
+        },
+        {
+          "description": "3 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/24/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 22,
       "name": "Vale Food Co",
       "address": "9537 S DIXIE HWY, Miami, FL 33156",
       "county": "Miami-Dade",
@@ -791,7 +671,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 23,
       "name": "Khan Babba",
       "address": "1755 N UNIVERSITY DR, Plantation, FL 33322",
       "county": "Broward",
@@ -821,7 +701,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 24,
       "name": "Guarapo",
       "address": "553 NE 81 ST, Miami, FL 33138",
       "county": "Miami-Dade",
@@ -851,7 +731,7 @@
       ]
     },
     {
-      "id": 29,
+      "id": 25,
       "name": "Z Ramen",
       "address": "8352  MILLS DR, Miami, FL 33183",
       "county": "Miami-Dade",
@@ -881,7 +761,7 @@
       ]
     },
     {
-      "id": 30,
+      "id": 26,
       "name": "Luis Galindo Latin American 2",
       "address": "10700 SW 24 ST, Miami, FL 33165",
       "county": "Miami-Dade",
@@ -911,7 +791,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 27,
       "name": "China Beach / Wok On The Beach",
       "address": "3919 ALTON RD, Miami Beach, FL 33140",
       "county": "Miami-Dade",
@@ -941,7 +821,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 28,
       "name": "Rinconcito Cuban Kitchen Restaurant Inc",
       "address": "9059 SW 73RD CT, Miami, FL 33156",
       "county": "Miami-Dade",
@@ -971,7 +851,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 29,
       "name": "Wings & More",
       "address": "2525 W DAVIE BLVD, Fort Lauderdale, FL 33312",
       "county": "Broward",
@@ -1001,7 +881,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 30,
       "name": "Ny Pizza Dept Ii",
       "address": "6177 JOG RD D-13, Lake Worth, FL 33467",
       "county": "Palm Beach",
@@ -1031,7 +911,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 31,
       "name": "Le Specialita / Kryu",
       "address": "40 NE 41 ST, Miami, FL 33137",
       "county": "Miami-Dade",
@@ -1061,67 +941,37 @@
       ]
     },
     {
-      "id": 36,
-      "name": "Palm Diner",
-      "address": "9860 S MILITARY TRL STE J1, Boynton Beach, FL 33436",
-      "county": "Palm Beach",
-      "lat": 26.529915,
-      "lng": -80.122697,
-      "totalViolations": 17,
-      "hpViolations": 8,
-      "v36Count": 1,
-      "disposition": "Administrative complaint recommended",
-      "priority": "HOT",
-      "license": "6010059",
-      "latest_inspection": "09/24/2026",
-      "outreach_hook": "17 violations + 1x ceiling/vent (V36) + 8 high-priority + administrative complaint recommended",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
-          "severity": "High Priority",
-          "date": "09/24/2026",
-          "disposition": "Administrative complaint recommended"
-        },
-        {
-          "description": "8 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/24/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 37,
-      "name": "Sushi Sake",
-      "address": "24854 SW 177 AVE, Homestead, FL 33031",
+      "id": 32,
+      "name": "1910 Restaurant And Bar Miami Lakes",
+      "address": "6743 MAIN ST, Miami Lakes, FL 33014",
       "county": "Miami-Dade",
-      "lat": 25.535206,
-      "lng": -80.478073,
-      "totalViolations": 22,
-      "hpViolations": 6,
+      "lat": 25.913278,
+      "lng": -80.310022,
+      "totalViolations": 25,
+      "hpViolations": 5,
       "v36Count": 2,
-      "disposition": "Administrative complaint recommended",
-      "priority": "HOT",
-      "license": "2325932",
-      "latest_inspection": "09/29/2026",
-      "outreach_hook": "22 violations + 2x ceiling/vent (V36) + 6 high-priority + administrative complaint recommended",
+      "disposition": "Warning Issued",
+      "priority": "WARM",
+      "license": "2330522",
+      "latest_inspection": "11/23/2026",
+      "outreach_hook": "25 violations + 2x ceiling/vent (V36) + 5 high-priority + warning issued",
       "violations": [
         {
           "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
           "severity": "High Priority",
-          "date": "09/29/2026",
-          "disposition": "Administrative complaint recommended"
+          "date": "11/23/2026",
+          "disposition": "Warning Issued"
         },
         {
-          "description": "6 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "description": "5 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
           "severity": "High Priority",
-          "date": "09/29/2026",
+          "date": "11/23/2026",
           "disposition": ""
         }
       ]
     },
     {
-      "id": 38,
+      "id": 33,
       "name": "Vale Healthy Kitchen Brickell",
       "address": "900 S MIAMI AVE STE 125, Miami, FL 33130",
       "county": "Miami-Dade",
@@ -1151,7 +1001,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 34,
       "name": "Souvlaki Gr",
       "address": "8794 W BOYNTON BEACH BLVD STE 101, Boynton Beach, FL 33472",
       "county": "Palm Beach",
@@ -1181,7 +1031,7 @@
       ]
     },
     {
-      "id": 40,
+      "id": 35,
       "name": "Cafe Taberna Inc",
       "address": "7939 W 28 AVE, Hialeah, FL 33016",
       "county": "Miami-Dade",
@@ -1211,37 +1061,37 @@
       ]
     },
     {
-      "id": 41,
-      "name": "Ihop 36-217 North Miami",
-      "address": "12875 BISCAYNE BLVD, North Miami, FL 33181",
+      "id": 36,
+      "name": "O'Munaciello Ristorante-Pizzeria",
+      "address": "6405 BISCAYNE BLVD #105, Miami, FL 33138",
       "county": "Miami-Dade",
-      "lat": 25.895064,
-      "lng": -80.161972,
-      "totalViolations": 24,
-      "hpViolations": 5,
-      "v36Count": 3,
+      "lat": 25.835082,
+      "lng": -80.184031,
+      "totalViolations": 21,
+      "hpViolations": 6,
+      "v36Count": 2,
       "disposition": "Inspection Completed - No Further Action",
-      "priority": "WARM",
-      "license": "2333817",
-      "latest_inspection": "09/30/2026",
-      "outreach_hook": "24 violations + 3x ceiling/vent (V36) + 5 high-priority + inspection completed - no further action",
+      "priority": "HOT",
+      "license": "2335378",
+      "latest_inspection": "11/24/2026",
+      "outreach_hook": "21 violations + 2x ceiling/vent (V36) + 6 high-priority + inspection completed - no further action",
       "violations": [
         {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 3x.",
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
           "severity": "High Priority",
-          "date": "09/30/2026",
+          "date": "11/24/2026",
           "disposition": "Inspection Completed - No Further Action"
         },
         {
-          "description": "5 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "description": "6 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
           "severity": "High Priority",
-          "date": "09/30/2026",
+          "date": "11/24/2026",
           "disposition": ""
         }
       ]
     },
     {
-      "id": 42,
+      "id": 37,
       "name": "Bangkok Bangkok",
       "address": "12584 SW 88 ST, Miami, FL 33186",
       "county": "Miami-Dade",
@@ -1271,7 +1121,7 @@
       ]
     },
     {
-      "id": 43,
+      "id": 38,
       "name": "Chez Le Bebe Restaurant",
       "address": "114 NE 54TH STREET, Miami, FL 33137",
       "county": "Miami-Dade",
@@ -1301,7 +1151,7 @@
       ]
     },
     {
-      "id": 44,
+      "id": 39,
       "name": "Sushi Yami",
       "address": "6177 JOG RD, Lake Worth, FL 33467",
       "county": "Palm Beach",
@@ -1331,37 +1181,7 @@
       ]
     },
     {
-      "id": 45,
-      "name": "Batch Gastropub",
-      "address": "30 SW 12 ST, Miami, FL 33130",
-      "county": "Miami-Dade",
-      "lat": 25.762471,
-      "lng": -80.194173,
-      "totalViolations": 19,
-      "hpViolations": 6,
-      "v36Count": 3,
-      "disposition": "Warning Issued",
-      "priority": "HOT",
-      "license": "2333970",
-      "latest_inspection": "11/17/2026",
-      "outreach_hook": "19 violations + 3x ceiling/vent (V36) + 6 high-priority + warning issued",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 3x.",
-          "severity": "High Priority",
-          "date": "11/17/2026",
-          "disposition": "Warning Issued"
-        },
-        {
-          "description": "6 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "11/17/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 46,
+      "id": 40,
       "name": "Inari Sushi Fusion",
       "address": "10712 SW 113 PL, Miami, FL 33176",
       "county": "Miami-Dade",
@@ -1391,7 +1211,7 @@
       ]
     },
     {
-      "id": 47,
+      "id": 41,
       "name": "Novel Cafe Social",
       "address": "2323 N MIAMI AVE, Miami, FL 33137",
       "county": "Miami-Dade",
@@ -1421,7 +1241,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 42,
       "name": "Lira Beirut Eatery",
       "address": "2000 NW 2 AVE, Miami, FL 33127",
       "county": "Miami-Dade",
@@ -1451,7 +1271,7 @@
       ]
     },
     {
-      "id": 49,
+      "id": 43,
       "name": "Riceup Asian Kitchen",
       "address": "16642 SADDLE CLUB RD, Weston, FL 33326",
       "county": "Broward",
@@ -1481,37 +1301,7 @@
       ]
     },
     {
-      "id": 50,
-      "name": "Royal Palm Grill & Deli",
-      "address": "806 N KROME AVE, Homestead, FL 33030",
-      "county": "Miami-Dade",
-      "lat": 25.477289,
-      "lng": -80.477614,
-      "totalViolations": 18,
-      "hpViolations": 6,
-      "v36Count": 4,
-      "disposition": "Inspection Completed - No Further Action",
-      "priority": "HOT",
-      "license": "2302940",
-      "latest_inspection": "09/28/2026",
-      "outreach_hook": "18 violations + 4x ceiling/vent (V36) + 6 high-priority + inspection completed - no further action",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 4x.",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": "Inspection Completed - No Further Action"
-        },
-        {
-          "description": "6 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 51,
+      "id": 44,
       "name": "La Carreta Restaurant Iv",
       "address": "5350 W 16 AVE, Hialeah, FL 330122165",
       "county": "Miami-Dade",
@@ -1541,7 +1331,7 @@
       ]
     },
     {
-      "id": 52,
+      "id": 45,
       "name": "Havana 40",
       "address": "4421 SW 75 AVE #12, Miami, FL 33155",
       "county": "Miami-Dade",
@@ -1571,7 +1361,7 @@
       ]
     },
     {
-      "id": 53,
+      "id": 46,
       "name": "Happy House",
       "address": "28708 S DIXIE HWY, Homestead, FL 33030",
       "county": "Miami-Dade",
@@ -1601,7 +1391,7 @@
       ]
     },
     {
-      "id": 54,
+      "id": 47,
       "name": "Cozy Corner",
       "address": "90 WESTWARD DR, Miami Spgs, FL 331665256",
       "county": "Miami-Dade",
@@ -1631,7 +1421,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 48,
       "name": "Luna Pasta E Dolci",
       "address": "6927 BISCAYNE BLVD, Miami, FL 33138",
       "county": "Miami-Dade",
@@ -1661,7 +1451,7 @@
       ]
     },
     {
-      "id": 56,
+      "id": 49,
       "name": "Rio Grande Churrascaria",
       "address": "9559 S DIXIE HWY, Pinecrest, FL 33156",
       "county": "Miami-Dade",
@@ -1691,7 +1481,7 @@
       ]
     },
     {
-      "id": 57,
+      "id": 50,
       "name": "New Hong Kong",
       "address": "3116 W 76 ST, Hialeah, FL 33018",
       "county": "Miami-Dade",
@@ -1721,7 +1511,7 @@
       ]
     },
     {
-      "id": 58,
+      "id": 51,
       "name": "Bonsai Thai + Sushi Restaurant",
       "address": "14238 SW 8 ST, Miami, FL 33184",
       "county": "Miami-Dade",
@@ -1751,7 +1541,7 @@
       ]
     },
     {
-      "id": 59,
+      "id": 52,
       "name": "Sushi Sake",
       "address": "9565 SW 72 ST, Miami, FL 33173",
       "county": "Miami-Dade",
@@ -1781,7 +1571,7 @@
       ]
     },
     {
-      "id": 60,
+      "id": 53,
       "name": "Hook Fish And Chicken",
       "address": "18450 NW 2 AVE, Miami Gardens, FL 33169",
       "county": "Miami-Dade",
@@ -1811,7 +1601,7 @@
       ]
     },
     {
-      "id": 61,
+      "id": 54,
       "name": "The Citadel",
       "address": "8300 NE 2 AVENUE, Miami, FL 33138",
       "county": "Miami-Dade",
@@ -1841,7 +1631,7 @@
       ]
     },
     {
-      "id": 62,
+      "id": 55,
       "name": "Dukunoo Jamaican Kitchen",
       "address": "316 NW 24 ST, Wynwood, FL 33127",
       "county": "Miami-Dade",
@@ -1871,7 +1661,7 @@
       ]
     },
     {
-      "id": 63,
+      "id": 56,
       "name": "Bocas Grill Doral",
       "address": "10201 NW 58 ST  UNIT 108, Doral, FL 33178",
       "county": "Miami-Dade",
@@ -1901,7 +1691,7 @@
       ]
     },
     {
-      "id": 64,
+      "id": 57,
       "name": "Sumo Asian Kitchen",
       "address": "2873 -2875 S UNIVERSITY DR, Davie, FL 33328",
       "county": "Broward",
@@ -1931,7 +1721,7 @@
       ]
     },
     {
-      "id": 65,
+      "id": 58,
       "name": "Ihop 36-157",
       "address": "1503 BELVEDERE RD, West Palm Beach, FL 33406",
       "county": "Palm Beach",
@@ -1961,67 +1751,67 @@
       ]
     },
     {
-      "id": 66,
-      "name": "Cambridge Holdco Llc",
-      "address": "1124 ROYAL PALM BEACH BLVD, West Palm Beach, FL 33411",
-      "county": "Palm Beach",
-      "lat": 26.706604,
-      "lng": -80.229147,
-      "totalViolations": 20,
-      "hpViolations": 5,
+      "id": 59,
+      "name": "Siam Rice Thai & Sushi Restaurant",
+      "address": "7941 BISCAYNE BLVD, Miami, FL 33138",
+      "county": "Miami-Dade",
+      "lat": 25.848197,
+      "lng": -80.184569,
+      "totalViolations": 22,
+      "hpViolations": 4,
       "v36Count": 3,
-      "disposition": "Warning Issued",
+      "disposition": "Inspection Completed - No Further Action",
       "priority": "WARM",
-      "license": "6020866",
-      "latest_inspection": "09/29/2026",
-      "outreach_hook": "20 violations + 3x ceiling/vent (V36) + 5 high-priority + warning issued",
+      "license": "2328893",
+      "latest_inspection": "11/23/2026",
+      "outreach_hook": "22 violations + 3x ceiling/vent (V36) + 4 high-priority + inspection completed - no further action",
       "violations": [
         {
           "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 3x.",
           "severity": "High Priority",
-          "date": "09/29/2026",
+          "date": "11/23/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "4 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/23/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Cafe Frappe",
+      "address": "6525 COLLINS AVE, Miami Beach, FL 33141",
+      "county": "Miami-Dade",
+      "lat": 25.848822,
+      "lng": -80.120216,
+      "totalViolations": 19,
+      "hpViolations": 5,
+      "v36Count": 1,
+      "disposition": "Warning Issued",
+      "priority": "WARM",
+      "license": "2331066",
+      "latest_inspection": "11/23/2026",
+      "outreach_hook": "19 violations + 1x ceiling/vent (V36) + 5 high-priority + warning issued",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
+          "severity": "High Priority",
+          "date": "11/23/2026",
           "disposition": "Warning Issued"
         },
         {
           "description": "5 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
           "severity": "High Priority",
-          "date": "09/29/2026",
+          "date": "11/23/2026",
           "disposition": ""
         }
       ]
     },
     {
-      "id": 67,
-      "name": "Mi Tierra Bar And Kitchen",
-      "address": "13804 SW 56 ST, Miami, FL 33175",
-      "county": "Miami-Dade",
-      "lat": 25.714317,
-      "lng": -80.415543,
-      "totalViolations": 16,
-      "hpViolations": 6,
-      "v36Count": 2,
-      "disposition": "Warning Issued",
-      "priority": "HOT",
-      "license": "2327179",
-      "latest_inspection": "09/30/2026",
-      "outreach_hook": "16 violations + 2x ceiling/vent (V36) + 6 high-priority + warning issued",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
-          "severity": "High Priority",
-          "date": "09/30/2026",
-          "disposition": "Warning Issued"
-        },
-        {
-          "description": "6 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/30/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 68,
+      "id": 61,
       "name": "La Bodega Restaurant",
       "address": "13774 SW 88 ST, Miami, FL 33186",
       "county": "Miami-Dade",
@@ -2051,7 +1841,7 @@
       ]
     },
     {
-      "id": 69,
+      "id": 62,
       "name": "Jenni'S Panaderia Salvadorena Corp",
       "address": "204 WASHINGTON AVE, Homestead, FL 33030",
       "county": "Miami-Dade",
@@ -2081,7 +1871,7 @@
       ]
     },
     {
-      "id": 70,
+      "id": 63,
       "name": "La Boulangerie Boul'Mich",
       "address": "9690 NW 41 ST UNIT 6, Doral, FL 33178",
       "county": "Miami-Dade",
@@ -2111,7 +1901,7 @@
       ]
     },
     {
-      "id": 71,
+      "id": 64,
       "name": "Sushi Maki",
       "address": "2550 SOUTH BAYSHORE DRIVE SUITE 104, Miami, FL 33133",
       "county": "Miami-Dade",
@@ -2141,37 +1931,7 @@
       ]
     },
     {
-      "id": 72,
-      "name": "Lazy Days Restaurant",
-      "address": "79867 OVERSEAS HWY VLG OF I, Islamorada, FL 33036",
-      "county": "Monroe",
-      "lat": 24.899015,
-      "lng": -80.657378,
-      "totalViolations": 19,
-      "hpViolations": 5,
-      "v36Count": 1,
-      "disposition": "Inspection Completed - No Further Action",
-      "priority": "WARM",
-      "license": "5402057",
-      "latest_inspection": "09/25/2026",
-      "outreach_hook": "19 violations + 1x ceiling/vent (V36) + 5 high-priority + inspection completed - no further action",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
-          "severity": "High Priority",
-          "date": "09/25/2026",
-          "disposition": "Inspection Completed - No Further Action"
-        },
-        {
-          "description": "5 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/25/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 73,
+      "id": 65,
       "name": "Rockhouse Live Key West",
       "address": "404 SOUTHARD ST, Key West, FL 33040",
       "county": "Monroe",
@@ -2201,7 +1961,7 @@
       ]
     },
     {
-      "id": 74,
+      "id": 66,
       "name": "Captains Tavern",
       "address": "9621 S DIXIE HWY, Miami, FL 331562804",
       "county": "Miami-Dade",
@@ -2231,7 +1991,7 @@
       ]
     },
     {
-      "id": 75,
+      "id": 67,
       "name": "Kampai Japanese Restaurant",
       "address": "8745 SW 72 ST, Miami, FL 331733511",
       "county": "Miami-Dade",
@@ -2261,7 +2021,7 @@
       ]
     },
     {
-      "id": 76,
+      "id": 68,
       "name": "Leo'S House Restaurante",
       "address": "7911 W 26TH AVE, Hialeah, FL 33016",
       "county": "Miami-Dade",
@@ -2291,7 +2051,7 @@
       ]
     },
     {
-      "id": 77,
+      "id": 69,
       "name": "41 Miami",
       "address": "4101 PINETREE DR, Miami Beach, FL 33140",
       "county": "Miami-Dade",
@@ -2321,7 +2081,7 @@
       ]
     },
     {
-      "id": 78,
+      "id": 70,
       "name": "Studio 24",
       "address": "1250 S MIAMI AVE UNIT 107, Miami, FL 33130",
       "county": "Miami-Dade",
@@ -2351,7 +2111,7 @@
       ]
     },
     {
-      "id": 79,
+      "id": 71,
       "name": "Great Wall Taki Outi",
       "address": "82685 OVERSEAS HWY, Islamorada, FL 33036-3628",
       "county": "Monroe",
@@ -2381,7 +2141,7 @@
       ]
     },
     {
-      "id": 80,
+      "id": 72,
       "name": "Crazy Horse Saloon",
       "address": "4240 NORTHLAKE BLVD, Palm Beach Gardens, FL 33410",
       "county": "Palm Beach",
@@ -2411,7 +2171,7 @@
       ]
     },
     {
-      "id": 81,
+      "id": 73,
       "name": "La Hormiga De Oro",
       "address": "12104-12106 SW 117 CT, Miami, FL 33186",
       "county": "Miami-Dade",
@@ -2441,7 +2201,7 @@
       ]
     },
     {
-      "id": 82,
+      "id": 74,
       "name": "Palo Quemao",
       "address": "350 NE 24 ST UNIT 109, Miami, FL 33137",
       "county": "Miami-Dade",
@@ -2471,7 +2231,7 @@
       ]
     },
     {
-      "id": 83,
+      "id": 75,
       "name": "Einstein Bros Bagel Cafe #1218",
       "address": "2465 UNIVERSITY DR, Coral Springs, FL 33065",
       "county": "Broward",
@@ -2501,67 +2261,7 @@
       ]
     },
     {
-      "id": 84,
-      "name": "Rio Grande Churrascaria",
-      "address": "11995 SW 26 ST, Miami, FL 33175",
-      "county": "Miami-Dade",
-      "lat": 25.745431,
-      "lng": -80.390018,
-      "totalViolations": 22,
-      "hpViolations": 3,
-      "v36Count": 4,
-      "disposition": "Call Back - Extension given, pending",
-      "priority": "WARM",
-      "license": "2325748",
-      "latest_inspection": "09/24/2026",
-      "outreach_hook": "22 violations + 4x ceiling/vent (V36) + 3 high-priority + call back - extension given, pending",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 4x.",
-          "severity": "High Priority",
-          "date": "09/24/2026",
-          "disposition": "Call Back - Extension given, pending"
-        },
-        {
-          "description": "3 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/24/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "name": "Mowry Street Restaurant",
-      "address": "328 W MOWRY ST, Homestead, FL 330305840",
-      "county": "Miami-Dade",
-      "lat": 25.469738,
-      "lng": -80.482786,
-      "totalViolations": 16,
-      "hpViolations": 5,
-      "v36Count": 3,
-      "disposition": "Inspection Completed - No Further Action",
-      "priority": "WARM",
-      "license": "2326135",
-      "latest_inspection": "09/28/2026",
-      "outreach_hook": "16 violations + 3x ceiling/vent (V36) + 5 high-priority + inspection completed - no further action",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 3x.",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": "Inspection Completed - No Further Action"
-        },
-        {
-          "description": "5 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 86,
+      "id": 76,
       "name": "La Lomita Corp",
       "address": "9410 NW 109 ST, Medley, FL 33178",
       "county": "Miami-Dade",
@@ -2591,7 +2291,7 @@
       ]
     },
     {
-      "id": 87,
+      "id": 77,
       "name": "Taj Mahal Indian Cuisine",
       "address": "2216 NE 123  ST, North Miami, FL 33181",
       "county": "Miami-Dade",
@@ -2621,7 +2321,7 @@
       ]
     },
     {
-      "id": 88,
+      "id": 78,
       "name": "Pack Supermarket",
       "address": "8235 NE 2 AVE, Miami, FL 33138",
       "county": "Miami-Dade",
@@ -2651,7 +2351,7 @@
       ]
     },
     {
-      "id": 89,
+      "id": 79,
       "name": "Luna Pasta E Dolci",
       "address": "6815 BISCAYNE BLVD #101, Miami, FL 33138",
       "county": "Miami-Dade",
@@ -2681,7 +2381,7 @@
       ]
     },
     {
-      "id": 90,
+      "id": 80,
       "name": "Goodtown Buffet",
       "address": "218 NE 8 ST, Homestead, FL 33030",
       "county": "Miami-Dade",
@@ -2711,7 +2411,7 @@
       ]
     },
     {
-      "id": 91,
+      "id": 81,
       "name": "Angelas Mexican Bar & Grill",
       "address": "99202 OVERSEAS HWY, Key Largo, FL 33037",
       "county": "Monroe",
@@ -2741,7 +2441,7 @@
       ]
     },
     {
-      "id": 92,
+      "id": 82,
       "name": "China House",
       "address": "6516 W ATLANTIC BLVD, Margate, FL 33063",
       "county": "Broward",
@@ -2771,7 +2471,7 @@
       ]
     },
     {
-      "id": 93,
+      "id": 83,
       "name": "La Perla Seafood Bar & Grill",
       "address": "1396 SW 160 AVE, Sunrise, FL 33326",
       "county": "Broward",
@@ -2801,7 +2501,7 @@
       ]
     },
     {
-      "id": 94,
+      "id": 84,
       "name": "Shahi Indopak Restaurant",
       "address": "4465 N UNIVERSITY DR, Lauderhill, FL 33351",
       "county": "Broward",
@@ -2831,7 +2531,7 @@
       ]
     },
     {
-      "id": 95,
+      "id": 85,
       "name": "Elmo'S Rock Bar & Grill Inc",
       "address": "9770 S MILITARY TRL B2-3, Boynton Beach, FL 33436",
       "county": "Palm Beach",
@@ -2861,7 +2561,7 @@
       ]
     },
     {
-      "id": 96,
+      "id": 86,
       "name": "Ciboney Restaurant",
       "address": "18474 NW 67 AVE, Miami, FL 33015",
       "county": "Miami-Dade",
@@ -2891,7 +2591,7 @@
       ]
     },
     {
-      "id": 97,
+      "id": 87,
       "name": "Compass Group Usa Inc",
       "address": "11800 SW 147 AVE, Miami, FL 33196",
       "county": "Miami-Dade",
@@ -2921,37 +2621,7 @@
       ]
     },
     {
-      "id": 98,
-      "name": "Roasters N Toasters",
-      "address": "9465 S DIXIE HWY, Pinecrest, FL 33156",
-      "county": "Miami-Dade",
-      "lat": 25.682697,
-      "lng": -80.314619,
-      "totalViolations": 24,
-      "hpViolations": 2,
-      "v36Count": 4,
-      "disposition": "Inspection Completed - No Further Action",
-      "priority": "WARM",
-      "license": "2323259",
-      "latest_inspection": "09/29/2026",
-      "outreach_hook": "24 violations + 4x ceiling/vent (V36) + 2 high-priority + inspection completed - no further action",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 4x.",
-          "severity": "High Priority",
-          "date": "09/29/2026",
-          "disposition": "Inspection Completed - No Further Action"
-        },
-        {
-          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/29/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 99,
+      "id": 88,
       "name": "Bagel Express",
       "address": "11616 SW 88 ST, Miami, FL 33176",
       "county": "Miami-Dade",
@@ -2981,7 +2651,7 @@
       ]
     },
     {
-      "id": 100,
+      "id": 89,
       "name": "Boater'S Grill",
       "address": "1200 CRANDON BLVD, Key Biscayne, FL 33149",
       "county": "Miami-Dade",
@@ -3011,7 +2681,7 @@
       ]
     },
     {
-      "id": 101,
+      "id": 90,
       "name": "El Porton De La Flaca",
       "address": "1460 NW 107 AVENUE STE 29B AND 30C, Miami, FL 33172",
       "county": "Miami-Dade",
@@ -3041,7 +2711,7 @@
       ]
     },
     {
-      "id": 102,
+      "id": 91,
       "name": "Hooky Entertainment Homestead",
       "address": "100 S KROME AVE, Homestead, FL 33030",
       "county": "Miami-Dade",
@@ -3071,7 +2741,7 @@
       ]
     },
     {
-      "id": 103,
+      "id": 92,
       "name": "The Healthy Kitchen Miami",
       "address": "8765 SW 132 ST, Miami, FL 33176",
       "county": "Miami-Dade",
@@ -3101,7 +2771,7 @@
       ]
     },
     {
-      "id": 104,
+      "id": 93,
       "name": "Mikes Pizzeria",
       "address": "13712 SW 84 ST, Miami, FL 331834017",
       "county": "Miami-Dade",
@@ -3131,7 +2801,7 @@
       ]
     },
     {
-      "id": 105,
+      "id": 94,
       "name": "Giardino Gourmet Salads",
       "address": "11402 NW 41 ST #110, Doral, FL 33178",
       "county": "Miami-Dade",
@@ -3161,7 +2831,7 @@
       ]
     },
     {
-      "id": 106,
+      "id": 95,
       "name": "Don Chepe'S Mexican Grill",
       "address": "8901 SW 157 AVE, STE 1&2, Miami, FL 33196",
       "county": "Miami-Dade",
@@ -3191,7 +2861,7 @@
       ]
     },
     {
-      "id": 107,
+      "id": 96,
       "name": "Sylvano",
       "address": "2426 NE 2 AVE, Miami, FL 33137",
       "county": "Miami-Dade",
@@ -3221,7 +2891,7 @@
       ]
     },
     {
-      "id": 108,
+      "id": 97,
       "name": "Chamos Cafã",
       "address": "10895 NW 41 ST, Doral, FL 33178",
       "county": "Miami-Dade",
@@ -3251,7 +2921,7 @@
       ]
     },
     {
-      "id": 109,
+      "id": 98,
       "name": "Playpen 2",
       "address": "3890 NW 36 STREET, Hialeah, FL 33142",
       "county": "Miami-Dade",
@@ -3281,7 +2951,7 @@
       ]
     },
     {
-      "id": 110,
+      "id": 99,
       "name": "Tinta Y Cafe Miami Shores",
       "address": "9840 NE 2 AVE, Miami Shores, FL 33138",
       "county": "Miami-Dade",
@@ -3311,37 +2981,7 @@
       ]
     },
     {
-      "id": 111,
-      "name": "Glatt Miami",
-      "address": "4747 COLLINS AVENUE, Miami Beach, FL 33140",
-      "county": "Miami-Dade",
-      "lat": 25.821513,
-      "lng": -80.122528,
-      "totalViolations": 14,
-      "hpViolations": 5,
-      "v36Count": 1,
-      "disposition": "Warning Issued",
-      "priority": "WARM",
-      "license": "2337322",
-      "latest_inspection": "09/30/2026",
-      "outreach_hook": "14 violations + 1x ceiling/vent (V36) + 5 high-priority + warning issued",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
-          "severity": "High Priority",
-          "date": "09/30/2026",
-          "disposition": "Warning Issued"
-        },
-        {
-          "description": "5 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/30/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 112,
+      "id": 100,
       "name": "Fuegos Del Sur",
       "address": "8202 MILLS DR, Miami, FL 33183",
       "county": "Miami-Dade",
@@ -3371,7 +3011,7 @@
       ]
     },
     {
-      "id": 113,
+      "id": 101,
       "name": "Shah'S Bakery",
       "address": "13299 SW 124 ST, Miami, FL 33186",
       "county": "Miami-Dade",
@@ -3401,7 +3041,7 @@
       ]
     },
     {
-      "id": 114,
+      "id": 102,
       "name": "Bulla Gastrobar",
       "address": "2747 NE 193 ST #10, Aventura, FL 33180",
       "county": "Miami-Dade",
@@ -3431,7 +3071,7 @@
       ]
     },
     {
-      "id": 115,
+      "id": 103,
       "name": "Mongolia Wok",
       "address": "1403 LYONS RD, Coconut Creek, FL 33063",
       "county": "Broward",
@@ -3461,7 +3101,7 @@
       ]
     },
     {
-      "id": 116,
+      "id": 104,
       "name": "El Colombiano",
       "address": "2221 N COMMERCE PKWY, Weston, FL 33326",
       "county": "Broward",
@@ -3491,7 +3131,7 @@
       ]
     },
     {
-      "id": 117,
+      "id": 105,
       "name": "Peru Puro Sabor",
       "address": "5021 S STATE RD 7 #209, Davie, FL 33314",
       "county": "Broward",
@@ -3521,7 +3161,7 @@
       ]
     },
     {
-      "id": 118,
+      "id": 106,
       "name": "Snappers",
       "address": "5524 W OAKLAND PARK BLVD, Lauderhill, FL 33313",
       "county": "Broward",
@@ -3551,37 +3191,7 @@
       ]
     },
     {
-      "id": 119,
-      "name": "Twin Peaks Restaurant",
-      "address": "440 SW 145TH AVE, Pembroke Pines, FL 33027",
-      "county": "Broward",
-      "lat": 26.005404,
-      "lng": -80.333371,
-      "totalViolations": 11,
-      "hpViolations": 6,
-      "v36Count": 1,
-      "disposition": "Administrative complaint recommended",
-      "priority": "HOT",
-      "license": "1624270",
-      "latest_inspection": "09/24/2026",
-      "outreach_hook": "11 violations + 1x ceiling/vent (V36) + 6 high-priority + administrative complaint recommended",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
-          "severity": "High Priority",
-          "date": "09/24/2026",
-          "disposition": "Administrative complaint recommended"
-        },
-        {
-          "description": "6 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/24/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 120,
+      "id": 107,
       "name": "Pizza Panz",
       "address": "6250 LANTANA RD STE 26, Lake Worth, FL 33463",
       "county": "Palm Beach",
@@ -3611,37 +3221,7 @@
       ]
     },
     {
-      "id": 121,
-      "name": "Los Agaves Royal Palm Llc",
-      "address": "1179 ROYAL PALM BEACH BLVD, Royal Palm Beach, FL 33411",
-      "county": "Palm Beach",
-      "lat": 26.707681,
-      "lng": -80.229211,
-      "totalViolations": 14,
-      "hpViolations": 5,
-      "v36Count": 3,
-      "disposition": "Emergency order recommended",
-      "priority": "HOT",
-      "license": "6020988",
-      "latest_inspection": "09/24/2026",
-      "outreach_hook": "14 violations + 3x ceiling/vent (V36) + 5 high-priority + emergency order recommended",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 3x.",
-          "severity": "High Priority",
-          "date": "09/24/2026",
-          "disposition": "Emergency order recommended"
-        },
-        {
-          "description": "5 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/24/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 122,
+      "id": 108,
       "name": "Pho Hoa",
       "address": "6716 FOREST HILL BLVD, Greenacres, FL 33413",
       "county": "Palm Beach",
@@ -3671,7 +3251,7 @@
       ]
     },
     {
-      "id": 123,
+      "id": 109,
       "name": "Manou Caribbean Restaurant Llc",
       "address": "949 W CANAL ST N, Belle Glade, FL 33430",
       "county": "Palm Beach",
@@ -3701,7 +3281,7 @@
       ]
     },
     {
-      "id": 124,
+      "id": 110,
       "name": "Central Park Food Station #2",
       "address": "10771 NW 58 ST, Doral, FL 33178",
       "county": "Miami-Dade",
@@ -3731,7 +3311,7 @@
       ]
     },
     {
-      "id": 125,
+      "id": 111,
       "name": "El Sazon Cubano",
       "address": "7305 COLLINS AVE, Miami Beach, FL 33141",
       "county": "Miami-Dade",
@@ -3761,7 +3341,7 @@
       ]
     },
     {
-      "id": 126,
+      "id": 112,
       "name": "Crafty Crab Cajun Seafood Restaurant",
       "address": "15911 BISCAYNE BLVD, North Miami Beach, FL 33160",
       "county": "Miami-Dade",
@@ -3791,7 +3371,7 @@
       ]
     },
     {
-      "id": 127,
+      "id": 113,
       "name": "New York Pizzaa",
       "address": "1755 NW 7 ST, Miami, FL 33125",
       "county": "Miami-Dade",
@@ -3821,7 +3401,7 @@
       ]
     },
     {
-      "id": 128,
+      "id": 114,
       "name": "Hurricane Grill & Wings Of Kendall",
       "address": "15500 SW 88 STREET, Miami, FL 33196",
       "county": "Miami-Dade",
@@ -3851,7 +3431,7 @@
       ]
     },
     {
-      "id": 129,
+      "id": 115,
       "name": "El Mayoral",
       "address": "13726 SW 88 ST, Miami, FL 33186",
       "county": "Miami-Dade",
@@ -3881,7 +3461,7 @@
       ]
     },
     {
-      "id": 130,
+      "id": 116,
       "name": "Limoncello",
       "address": "1334 WASHINGTON AVE, Miami Beach, FL 33139",
       "county": "Miami-Dade",
@@ -3911,7 +3491,7 @@
       ]
     },
     {
-      "id": 131,
+      "id": 117,
       "name": "Bellillo - Pizzeria Napoletana",
       "address": "881 S MIAMI AVE, Miami, FL 33131",
       "county": "Miami-Dade",
@@ -3941,7 +3521,7 @@
       ]
     },
     {
-      "id": 132,
+      "id": 118,
       "name": "Rishtedar",
       "address": "232 NW 24 ST, Miami, FL 33127",
       "county": "Miami-Dade",
@@ -3971,7 +3551,7 @@
       ]
     },
     {
-      "id": 133,
+      "id": 119,
       "name": "Uptown 66 Taqueria",
       "address": "6600 BISCAYNE BLVD, Miami, FL 33138",
       "county": "Miami-Dade",
@@ -4001,7 +3581,7 @@
       ]
     },
     {
-      "id": 134,
+      "id": 120,
       "name": "Hoshi And Sushi Fusion Cuisine",
       "address": "2519 NE 2 AVE, Miami, FL 33137",
       "county": "Miami-Dade",
@@ -4031,67 +3611,7 @@
       ]
     },
     {
-      "id": 135,
-      "name": "Limon Y Sabor Peruvian Seafood",
-      "address": "2713 BISCAYNE BLVD, Miami, FL 33137",
-      "county": "Miami-Dade",
-      "lat": 25.803247,
-      "lng": -80.189214,
-      "totalViolations": 19,
-      "hpViolations": 3,
-      "v36Count": 2,
-      "disposition": "Inspection Completed - No Further Action",
-      "priority": "WARM",
-      "license": "2337528",
-      "latest_inspection": "09/29/2026",
-      "outreach_hook": "19 violations + 2x ceiling/vent (V36) + 3 high-priority + inspection completed - no further action",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
-          "severity": "High Priority",
-          "date": "09/29/2026",
-          "disposition": "Inspection Completed - No Further Action"
-        },
-        {
-          "description": "3 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/29/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 136,
-      "name": "Flora Plant Kitchen",
-      "address": "5580 NE 4 CT #4, Miami, FL 33137",
-      "county": "Miami-Dade",
-      "lat": 25.828907,
-      "lng": -80.187015,
-      "totalViolations": 19,
-      "hpViolations": 3,
-      "v36Count": 2,
-      "disposition": "Inspection Completed - No Further Action",
-      "priority": "WARM",
-      "license": "2337833",
-      "latest_inspection": "09/30/2026",
-      "outreach_hook": "19 violations + 2x ceiling/vent (V36) + 3 high-priority + inspection completed - no further action",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
-          "severity": "High Priority",
-          "date": "09/30/2026",
-          "disposition": "Inspection Completed - No Further Action"
-        },
-        {
-          "description": "3 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/30/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 137,
+      "id": 121,
       "name": "Salty Peaches Catering & Cafe",
       "address": "4353 NW 77 AVE, Miami, FL 33166",
       "county": "Miami-Dade",
@@ -4121,7 +3641,7 @@
       ]
     },
     {
-      "id": 138,
+      "id": 122,
       "name": "Pho Ben",
       "address": "7849 PINES BLVD, Pembroke Pines, FL 33024",
       "county": "Broward",
@@ -4151,7 +3671,7 @@
       ]
     },
     {
-      "id": 139,
+      "id": 123,
       "name": "Bangalore Dhaba Kabab & Karahi",
       "address": "1768 N UNIVERSITY DR, Pembroke Pines, FL 33024",
       "county": "Broward",
@@ -4181,7 +3701,7 @@
       ]
     },
     {
-      "id": 140,
+      "id": 124,
       "name": "Flame Japanese Hibachi",
       "address": "5707 N UNIVERSITY DR, Tamarac, FL 33321",
       "county": "Broward",
@@ -4211,7 +3731,7 @@
       ]
     },
     {
-      "id": 141,
+      "id": 125,
       "name": "Saitos Japanese Steak House",
       "address": "8316 JOG RD, Boynton Beach, FL 33437",
       "county": "Palm Beach",
@@ -4241,7 +3761,7 @@
       ]
     },
     {
-      "id": 142,
+      "id": 126,
       "name": "La Granja Restaurant",
       "address": "3301 NORTHLAKE BLVD, Palm Beach Gardens, FL 33410",
       "county": "Palm Beach",
@@ -4271,7 +3791,7 @@
       ]
     },
     {
-      "id": 143,
+      "id": 127,
       "name": "Sals Italian Ristorante",
       "address": "5500 S SR 7 STE 116, Lake Worth, FL 33467",
       "county": "Palm Beach",
@@ -4301,7 +3821,7 @@
       ]
     },
     {
-      "id": 144,
+      "id": 128,
       "name": "Miami Shores Golf Club",
       "address": "10000 BISCAYNE BLVD, Miami Shores, FL 33138-2646",
       "county": "Miami-Dade",
@@ -4331,7 +3851,7 @@
       ]
     },
     {
-      "id": 145,
+      "id": 129,
       "name": "Tradicion Hondurena Pollos Yihre",
       "address": "3003 NW 7 ST, Miami, FL 33125",
       "county": "Miami-Dade",
@@ -4361,67 +3881,37 @@
       ]
     },
     {
-      "id": 146,
-      "name": "El Rio Lindo Cafe Corp",
-      "address": "641 SW 12TH AVENUE, Miami, FL 33130",
+      "id": 130,
+      "name": "Mangal Edgewater",
+      "address": "2929 BISCAYNE BLVD, Miami, FL 33137",
       "county": "Miami-Dade",
-      "lat": 25.767297,
-      "lng": -80.214416,
-      "totalViolations": 18,
-      "hpViolations": 3,
+      "lat": 25.804609,
+      "lng": -80.189306,
+      "totalViolations": 15,
+      "hpViolations": 4,
       "v36Count": 1,
       "disposition": "Warning Issued",
       "priority": "WARM",
-      "license": "2330560",
-      "latest_inspection": "09/28/2026",
-      "outreach_hook": "18 violations + 1x ceiling/vent (V36) + 3 high-priority + warning issued",
+      "license": "2332466",
+      "latest_inspection": "11/23/2026",
+      "outreach_hook": "15 violations + 1x ceiling/vent (V36) + 4 high-priority + warning issued",
       "violations": [
         {
           "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
           "severity": "High Priority",
-          "date": "09/28/2026",
+          "date": "11/23/2026",
           "disposition": "Warning Issued"
-        },
-        {
-          "description": "3 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 147,
-      "name": "El Nuevo Progreseno.",
-      "address": "1717 NW 17 AVE 2, Miami, FL 33125",
-      "county": "Miami-Dade",
-      "lat": 25.791266,
-      "lng": -80.223108,
-      "totalViolations": 15,
-      "hpViolations": 4,
-      "v36Count": 3,
-      "disposition": "Inspection Completed - No Further Action",
-      "priority": "WARM",
-      "license": "2333165",
-      "latest_inspection": "09/25/2026",
-      "outreach_hook": "15 violations + 3x ceiling/vent (V36) + 4 high-priority + inspection completed - no further action",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 3x.",
-          "severity": "High Priority",
-          "date": "09/25/2026",
-          "disposition": "Inspection Completed - No Further Action"
         },
         {
           "description": "4 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
           "severity": "High Priority",
-          "date": "09/25/2026",
+          "date": "11/23/2026",
           "disposition": ""
         }
       ]
     },
     {
-      "id": 148,
+      "id": 131,
       "name": "Japanese Sokai Peruvian Sushi Bar",
       "address": "10141 W FLAGLER ST UNIT D130-D140, Miami, FL 33174",
       "county": "Miami-Dade",
@@ -4451,7 +3941,7 @@
       ]
     },
     {
-      "id": 149,
+      "id": 132,
       "name": "Craft South Miami",
       "address": "5868 SUNSET DR, Miami, FL 33143",
       "county": "Miami-Dade",
@@ -4481,37 +3971,7 @@
       ]
     },
     {
-      "id": 150,
-      "name": "Manjay Restaurant",
-      "address": "2000 NW 87 AVE UNIT 3, Doral, FL 33172",
-      "county": "Miami-Dade",
-      "lat": 25.792645,
-      "lng": -80.336906,
-      "totalViolations": 18,
-      "hpViolations": 3,
-      "v36Count": 1,
-      "disposition": "Inspection Completed - No Further Action",
-      "priority": "WARM",
-      "license": "2335329",
-      "latest_inspection": "09/25/2026",
-      "outreach_hook": "18 violations + 1x ceiling/vent (V36) + 3 high-priority + inspection completed - no further action",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
-          "severity": "High Priority",
-          "date": "09/25/2026",
-          "disposition": "Inspection Completed - No Further Action"
-        },
-        {
-          "description": "3 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/25/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 151,
+      "id": 133,
       "name": "La Boulangerie Boul'Mich",
       "address": "8283 SW 124 STREET, Pinecrest, FL 33156",
       "county": "Miami-Dade",
@@ -4541,7 +4001,7 @@
       ]
     },
     {
-      "id": 152,
+      "id": 134,
       "name": "Pho 79 Noodle And Grill",
       "address": "1415 SW 107 AVE, Miami, FL 33174",
       "county": "Miami-Dade",
@@ -4571,7 +4031,7 @@
       ]
     },
     {
-      "id": 153,
+      "id": 135,
       "name": "Motek Midtown Sesame",
       "address": "3255 NE 1 ST AVE, Miami, FL 33137",
       "county": "Miami-Dade",
@@ -4601,7 +4061,7 @@
       ]
     },
     {
-      "id": 154,
+      "id": 136,
       "name": "Mayami Mexicantina",
       "address": "130 NW 24 ST, Miami, FL 33127",
       "county": "Miami-Dade",
@@ -4631,37 +4091,7 @@
       ]
     },
     {
-      "id": 155,
-      "name": "Cote Korean Steak House",
-      "address": "3900 NE 2 AVENUE, Miami, FL 33137",
-      "county": "Miami-Dade",
-      "lat": 25.812843,
-      "lng": -80.191424,
-      "totalViolations": 21,
-      "hpViolations": 2,
-      "v36Count": 3,
-      "disposition": "Inspection Completed - No Further Action",
-      "priority": "WARM",
-      "license": "2336790",
-      "latest_inspection": "09/28/2026",
-      "outreach_hook": "21 violations + 3x ceiling/vent (V36) + 2 high-priority + inspection completed - no further action",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 3x.",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": "Inspection Completed - No Further Action"
-        },
-        {
-          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 156,
+      "id": 137,
       "name": "Sushi Sake Mimo",
       "address": "5700 BISCAYNE BLVD STE 101, Miami, FL 33137",
       "county": "Miami-Dade",
@@ -4691,7 +4121,7 @@
       ]
     },
     {
-      "id": 157,
+      "id": 138,
       "name": "The Big Chill Restaurant & Bar",
       "address": "104000 OVERSEAS HWY, Key Largo, FL 33037",
       "county": "Monroe",
@@ -4721,7 +4151,7 @@
       ]
     },
     {
-      "id": 158,
+      "id": 139,
       "name": "International House Of Pancakes 36-72",
       "address": "2305 N UNIVERSITY DR, Pembroke Pines, FL 33024-3617",
       "county": "Broward",
@@ -4751,7 +4181,7 @@
       ]
     },
     {
-      "id": 159,
+      "id": 140,
       "name": "El Tamarindo Cafe",
       "address": "233 SR 84, Fort Lauderdale, FL 33315",
       "county": "Broward",
@@ -4781,7 +4211,7 @@
       ]
     },
     {
-      "id": 160,
+      "id": 141,
       "name": "Weston Diner",
       "address": "4484 WESTON RD, Davie, FL 33331",
       "county": "Broward",
@@ -4811,67 +4241,7 @@
       ]
     },
     {
-      "id": 161,
-      "name": "Sushi N Thai",
-      "address": "3755 HOLLYWOOD BLVD, Hollywood, FL 33021",
-      "county": "Broward",
-      "lat": 26.010739,
-      "lng": -80.180784,
-      "totalViolations": 12,
-      "hpViolations": 5,
-      "v36Count": 2,
-      "disposition": "Inspection Completed - No Further Action",
-      "priority": "WARM",
-      "license": "1620460",
-      "latest_inspection": "09/29/2026",
-      "outreach_hook": "12 violations + 2x ceiling/vent (V36) + 5 high-priority + inspection completed - no further action",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
-          "severity": "High Priority",
-          "date": "09/29/2026",
-          "disposition": "Inspection Completed - No Further Action"
-        },
-        {
-          "description": "5 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/29/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 162,
-      "name": "The Knife",
-      "address": "9231 W ATLANTIC BLVD, Coral Springs, FL 33071",
-      "county": "Broward",
-      "lat": 26.237981,
-      "lng": -80.246235,
-      "totalViolations": 15,
-      "hpViolations": 4,
-      "v36Count": 1,
-      "disposition": "Warning Issued",
-      "priority": "WARM",
-      "license": "1626447",
-      "latest_inspection": "09/28/2026",
-      "outreach_hook": "15 violations + 1x ceiling/vent (V36) + 4 high-priority + warning issued",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": "Warning Issued"
-        },
-        {
-          "description": "4 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 163,
+      "id": 142,
       "name": "Greenacres Pizza",
       "address": "4645 LAKE WORTH RD, Greenacres, FL 33463",
       "county": "Palm Beach",
@@ -4901,37 +4271,7 @@
       ]
     },
     {
-      "id": 164,
-      "name": "Tacos Al Carbon Of Greenacres",
-      "address": "5380 10 AVE N, Greenacres, FL 33463",
-      "county": "Palm Beach",
-      "lat": 26.631186,
-      "lng": -80.127706,
-      "totalViolations": 15,
-      "hpViolations": 4,
-      "v36Count": 1,
-      "disposition": "Administrative complaint recommended",
-      "priority": "HOT",
-      "license": "6019086",
-      "latest_inspection": "09/28/2026",
-      "outreach_hook": "15 violations + 1x ceiling/vent (V36) + 4 high-priority + administrative complaint recommended",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": "Administrative complaint recommended"
-        },
-        {
-          "description": "4 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 165,
+      "id": 143,
       "name": "Ramen Lab Eatery West Boca",
       "address": "20449 SR 7 UNIT A5, Boca Raton, FL 33498",
       "county": "Palm Beach",
@@ -4961,7 +4301,7 @@
       ]
     },
     {
-      "id": 166,
+      "id": 144,
       "name": "Redland Golf Cntry Club Snacks Downstairs",
       "address": "24451 SW 177 AVE, Homestead, FL 330311235",
       "county": "Miami-Dade",
@@ -4991,7 +4331,7 @@
       ]
     },
     {
-      "id": 167,
+      "id": 145,
       "name": "Bistro 103",
       "address": "7707 NW 103  ST, Hialeah Gardens, FL 33016",
       "county": "Miami-Dade",
@@ -5021,7 +4361,7 @@
       ]
     },
     {
-      "id": 168,
+      "id": 146,
       "name": "La Carreta V Restaurant",
       "address": "11740 SW 88 ST, Miami, FL 331862102",
       "county": "Miami-Dade",
@@ -5051,7 +4391,7 @@
       ]
     },
     {
-      "id": 169,
+      "id": 147,
       "name": "Patio Tipico",
       "address": "4591 NW 36 ST, Miami Spgs, FL 33166",
       "county": "Miami-Dade",
@@ -5081,7 +4421,7 @@
       ]
     },
     {
-      "id": 170,
+      "id": 148,
       "name": "Hi Pot",
       "address": "1665 SW 107TH AVE, Miami, FL 33165",
       "county": "Miami-Dade",
@@ -5111,7 +4451,7 @@
       ]
     },
     {
-      "id": 171,
+      "id": 149,
       "name": "Casa Italia Cucina",
       "address": "401  BISCAYNE BLVD UNIT 1057N, Miami, FL 33132",
       "county": "Miami-Dade",
@@ -5141,7 +4481,7 @@
       ]
     },
     {
-      "id": 172,
+      "id": 150,
       "name": "El Nuevo Amanecer Cafe",
       "address": "3553 W 76 ST #13-14, Hialeah, FL 33018",
       "county": "Miami-Dade",
@@ -5171,7 +4511,7 @@
       ]
     },
     {
-      "id": 173,
+      "id": 151,
       "name": "Moon Thai & Japanese",
       "address": "16311 SW 88 ST, Miami, FL 33196",
       "county": "Miami-Dade",
@@ -5201,7 +4541,7 @@
       ]
     },
     {
-      "id": 174,
+      "id": 152,
       "name": "Battubelin",
       "address": "749 NE 79 ST, Miami, FL 33138",
       "county": "Miami-Dade",
@@ -5231,7 +4571,7 @@
       ]
     },
     {
-      "id": 175,
+      "id": 153,
       "name": "Pummarola.",
       "address": "3328 N MIAMI AVE, Miami, FL 33127",
       "county": "Miami-Dade",
@@ -5261,7 +4601,7 @@
       ]
     },
     {
-      "id": 176,
+      "id": 154,
       "name": "La Birra Bar",
       "address": "250 NW 24 ST CU 1, Miami, FL 33127",
       "county": "Miami-Dade",
@@ -5291,37 +4631,7 @@
       ]
     },
     {
-      "id": 177,
-      "name": "Ifra'S Indian Kitchen",
-      "address": "9543 S DIXIE HWY, Pinecrest, FL 33156",
-      "county": "Miami-Dade",
-      "lat": 25.681409,
-      "lng": -80.315621,
-      "totalViolations": 23,
-      "hpViolations": 1,
-      "v36Count": 6,
-      "disposition": "Call Back - Complied",
-      "priority": "WARM",
-      "license": "2335638",
-      "latest_inspection": "09/30/2026",
-      "outreach_hook": "23 violations + 6x ceiling/vent (V36) + 1 high-priority + call back - complied",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 6x.",
-          "severity": "High Priority",
-          "date": "09/30/2026",
-          "disposition": "Call Back - Complied"
-        },
-        {
-          "description": "1 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/30/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 178,
+      "id": 155,
       "name": "Mayas Kitchen 305",
       "address": "9706  SW 40 ST, Miami, FL 33165",
       "county": "Miami-Dade",
@@ -5351,7 +4661,7 @@
       ]
     },
     {
-      "id": 179,
+      "id": 156,
       "name": "La Vida Misma Restaurant & Bar",
       "address": "8945 SW 72 PL, Miami, FL 33156",
       "county": "Miami-Dade",
@@ -5381,7 +4691,7 @@
       ]
     },
     {
-      "id": 180,
+      "id": 157,
       "name": "Domoishi",
       "address": "8343 W FLAGLER ST, Miami, FL 33144",
       "county": "Miami-Dade",
@@ -5411,7 +4721,7 @@
       ]
     },
     {
-      "id": 181,
+      "id": 158,
       "name": "Coffee Break House",
       "address": "7251 BISCAYNE BOULEVARD, Miami, FL 33138",
       "county": "Miami-Dade",
@@ -5441,7 +4751,7 @@
       ]
     },
     {
-      "id": 182,
+      "id": 159,
       "name": "Castaways Restaurant",
       "address": "1406 OCEAN VIEW AVE, Marathon, FL 330502165",
       "county": "Monroe",
@@ -5471,7 +4781,7 @@
       ]
     },
     {
-      "id": 183,
+      "id": 160,
       "name": "Num Thai Restaurant",
       "address": "103200 OVERSEAS HWY STE 3, Key Largo, FL 33037",
       "county": "Monroe",
@@ -5501,7 +4811,7 @@
       ]
     },
     {
-      "id": 184,
+      "id": 161,
       "name": "Rickeys Restaurant And Sports Bar",
       "address": "4799 HOLLYWOOD BLVD, Hollywood, FL 33021",
       "county": "Broward",
@@ -5531,7 +4841,7 @@
       ]
     },
     {
-      "id": 185,
+      "id": 162,
       "name": "Wendy'S 1940",
       "address": "499 N STATE ROAD 7, Margate, FL 33063",
       "county": "Broward",
@@ -5561,7 +4871,7 @@
       ]
     },
     {
-      "id": 186,
+      "id": 163,
       "name": "Annes Paradise Takeout & Catering Restaurant Inc",
       "address": "2428 N SR 7, Lauderdale Lakes, FL 33313",
       "county": "Broward",
@@ -5591,7 +4901,7 @@
       ]
     },
     {
-      "id": 187,
+      "id": 164,
       "name": "Embarcadero 41",
       "address": "189 NW 136 AVE STE C, Sunrise, FL 33325",
       "county": "Broward",
@@ -5621,7 +4931,7 @@
       ]
     },
     {
-      "id": 188,
+      "id": 165,
       "name": "Picassos Pizza",
       "address": "2275 S  FEDERAL HWY STE 110, Delray Beach, FL 33483",
       "county": "Palm Beach",
@@ -5651,7 +4961,7 @@
       ]
     },
     {
-      "id": 189,
+      "id": 166,
       "name": "Holiday Inn - Boca Raton North",
       "address": "701 NW 53RD ST, Boca Raton, FL 33487",
       "county": "Palm Beach",
@@ -5681,7 +4991,7 @@
       ]
     },
     {
-      "id": 190,
+      "id": 167,
       "name": "Mercedes Cafecitos",
       "address": "3595 NW 54 ST, Miami, FL 33142",
       "county": "Miami-Dade",
@@ -5711,7 +5021,7 @@
       ]
     },
     {
-      "id": 191,
+      "id": 168,
       "name": "Wonder Wok Chinese Restaurant",
       "address": "21313 NW 2 AVE, Miami Gardens, FL 33169",
       "county": "Miami-Dade",
@@ -5741,7 +5051,7 @@
       ]
     },
     {
-      "id": 192,
+      "id": 169,
       "name": "San Villa Asian Fusion",
       "address": "30 NE 3 AVE, Miami, FL 33131",
       "county": "Miami-Dade",
@@ -5771,7 +5081,7 @@
       ]
     },
     {
-      "id": 193,
+      "id": 170,
       "name": "Fuegos Del Sur",
       "address": "10455 NW 41 ST, Miami, FL 33178",
       "county": "Miami-Dade",
@@ -5801,37 +5111,7 @@
       ]
     },
     {
-      "id": 194,
-      "name": "Jaya At Setai",
-      "address": "2001 COLLINS AVE, Miami Beach, FL 33139",
-      "county": "Miami-Dade",
-      "lat": 25.795637,
-      "lng": -80.129034,
-      "totalViolations": 13,
-      "hpViolations": 4,
-      "v36Count": 2,
-      "disposition": "Inspection Completed - No Further Action",
-      "priority": "WARM",
-      "license": "2331114",
-      "latest_inspection": "09/24/2026",
-      "outreach_hook": "13 violations + 2x ceiling/vent (V36) + 4 high-priority + inspection completed - no further action",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
-          "severity": "High Priority",
-          "date": "09/24/2026",
-          "disposition": "Inspection Completed - No Further Action"
-        },
-        {
-          "description": "4 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/24/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 195,
+      "id": 171,
       "name": "Palacio De Los Jugos",
       "address": "7085 SW 24 ST, Miami, FL 33155",
       "county": "Miami-Dade",
@@ -5861,7 +5141,7 @@
       ]
     },
     {
-      "id": 196,
+      "id": 172,
       "name": "Honest Roots",
       "address": "10437 NW 41 ST #12, Doral, FL 33178",
       "county": "Miami-Dade",
@@ -5885,7 +5165,7 @@
       ]
     },
     {
-      "id": 197,
+      "id": 173,
       "name": "Pura Vida Miami",
       "address": "1601 COLLINS AVE, Miami Beach, FL 33139",
       "county": "Miami-Dade",
@@ -5915,7 +5195,37 @@
       ]
     },
     {
-      "id": 198,
+      "id": 174,
+      "name": "Texas Roadhouse",
+      "address": "33250 S DIXIE HWY, Florida City, FL 33034",
+      "county": "Miami-Dade",
+      "lat": 25.45747,
+      "lng": -80.475243,
+      "totalViolations": 13,
+      "hpViolations": 4,
+      "v36Count": 2,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2334993",
+      "latest_inspection": "11/23/2026",
+      "outreach_hook": "13 violations + 2x ceiling/vent (V36) + 4 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
+          "severity": "High Priority",
+          "date": "11/23/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "4 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/23/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 175,
       "name": "Midtown Creamery",
       "address": "2690 NE 2 AVE, Miami, FL 33137",
       "county": "Miami-Dade",
@@ -5945,37 +5255,7 @@
       ]
     },
     {
-      "id": 199,
-      "name": "Caribe Restaurant 97Th Avenue",
-      "address": "9712 SW 24 STREET, Miami, FL 33165",
-      "county": "Miami-Dade",
-      "lat": 25.747132,
-      "lng": -80.353108,
-      "totalViolations": 19,
-      "hpViolations": 2,
-      "v36Count": 4,
-      "disposition": "Inspection Completed - No Further Action",
-      "priority": "WARM",
-      "license": "2336455",
-      "latest_inspection": "09/30/2026",
-      "outreach_hook": "19 violations + 4x ceiling/vent (V36) + 2 high-priority + inspection completed - no further action",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 4x.",
-          "severity": "High Priority",
-          "date": "09/30/2026",
-          "disposition": "Inspection Completed - No Further Action"
-        },
-        {
-          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/30/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 200,
+      "id": 176,
       "name": "Double Knot",
       "address": "2550 NW 2 AVE, Miami, FL 33127",
       "county": "Miami-Dade",
@@ -6005,7 +5285,7 @@
       ]
     },
     {
-      "id": 201,
+      "id": 177,
       "name": "Cg Retail Lp",
       "address": "2653 S BAYSHORE DR, Miami, FL 33133",
       "county": "Miami-Dade",
@@ -6035,7 +5315,7 @@
       ]
     },
     {
-      "id": 202,
+      "id": 178,
       "name": "Two Friends Patio Restaurant",
       "address": "512 FRONT STREET, Key West, FL 33040",
       "county": "Monroe",
@@ -6065,7 +5345,7 @@
       ]
     },
     {
-      "id": 203,
+      "id": 179,
       "name": "Joadis Grocery And Restaurant",
       "address": "3595 SW 46 AVE, Davie, FL 33314",
       "county": "Broward",
@@ -6095,7 +5375,7 @@
       ]
     },
     {
-      "id": 204,
+      "id": 180,
       "name": "Antonio'S Pizza Rant",
       "address": "13718 W SR 84, Davie, FL 33325",
       "county": "Broward",
@@ -6125,7 +5405,7 @@
       ]
     },
     {
-      "id": 205,
+      "id": 181,
       "name": "Doughboys Pizzeria And Italian Restaurant",
       "address": "829 SE 17 ST, Fort Lauderdale, FL 33316",
       "county": "Broward",
@@ -6155,7 +5435,7 @@
       ]
     },
     {
-      "id": 206,
+      "id": 182,
       "name": "Pollo Tipico",
       "address": "5011 S SR 7 BAY 101-3, Davie, FL 33314",
       "county": "Broward",
@@ -6185,7 +5465,7 @@
       ]
     },
     {
-      "id": 207,
+      "id": 183,
       "name": "Casa Tequila Mexican Restaurant",
       "address": "9617 WESTVIEW DR, Coral Springs, FL 33076",
       "county": "Broward",
@@ -6215,7 +5495,7 @@
       ]
     },
     {
-      "id": 208,
+      "id": 184,
       "name": "Agave Bandido",
       "address": "14531 SW 5 ST, Pembroke Pines, FL 33027",
       "county": "Broward",
@@ -6245,7 +5525,7 @@
       ]
     },
     {
-      "id": 209,
+      "id": 185,
       "name": "Thai Shokun",
       "address": "6346 LANTANA RD BAY #73, Lake Worth, FL 33463",
       "county": "Palm Beach",
@@ -6275,7 +5555,7 @@
       ]
     },
     {
-      "id": 210,
+      "id": 186,
       "name": "Ethereal",
       "address": "324 NE 3 AVE #1, Delray Beach, FL 33444",
       "county": "Palm Beach",
@@ -6305,7 +5585,7 @@
       ]
     },
     {
-      "id": 211,
+      "id": 187,
       "name": "La Brasa Grill",
       "address": "2320 SW 87  AVE, Miami, FL 33165",
       "county": "Miami-Dade",
@@ -6335,7 +5615,7 @@
       ]
     },
     {
-      "id": 212,
+      "id": 188,
       "name": "El Taco Rico",
       "address": "473 S DIXIE HWY, Coral Gables, FL 331462202",
       "county": "Miami-Dade",
@@ -6365,37 +5645,7 @@
       ]
     },
     {
-      "id": 213,
-      "name": "Osteria Vecchio Piemonte",
-      "address": "10480 SW 72 ST, Miami, FL 33173",
-      "county": "Miami-Dade",
-      "lat": 25.701118,
-      "lng": -80.363773,
-      "totalViolations": 15,
-      "hpViolations": 3,
-      "v36Count": 1,
-      "disposition": "Call Back - Complied",
-      "priority": "WARM",
-      "license": "2313116",
-      "latest_inspection": "09/25/2026",
-      "outreach_hook": "15 violations + 1x ceiling/vent (V36) + 3 high-priority + call back - complied",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
-          "severity": "High Priority",
-          "date": "09/25/2026",
-          "disposition": "Call Back - Complied"
-        },
-        {
-          "description": "3 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/25/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 214,
+      "id": 189,
       "name": "Ole Ole Steakhouse",
       "address": "626 LINCOLN RD, Miami Beach, FL 33139",
       "county": "Miami-Dade",
@@ -6425,7 +5675,7 @@
       ]
     },
     {
-      "id": 215,
+      "id": 190,
       "name": "Odalys Delight Cafe",
       "address": "9754 SW 24 ST, Miami, FL 33165",
       "county": "Miami-Dade",
@@ -6455,7 +5705,7 @@
       ]
     },
     {
-      "id": 216,
+      "id": 191,
       "name": "Union Station Cafe",
       "address": "9960 NW 116 WAY #1, Medley, FL 33178",
       "county": "Miami-Dade",
@@ -6485,7 +5735,7 @@
       ]
     },
     {
-      "id": 217,
+      "id": 192,
       "name": "Manjares Catering",
       "address": "9300 NW 41 ST, Doral, FL 33178",
       "county": "Miami-Dade",
@@ -6515,7 +5765,7 @@
       ]
     },
     {
-      "id": 218,
+      "id": 193,
       "name": "Crab Du Jour",
       "address": "3201 N MIAMI AVE STE 106, Miami, FL 33127",
       "county": "Miami-Dade",
@@ -6545,7 +5795,7 @@
       ]
     },
     {
-      "id": 219,
+      "id": 194,
       "name": "Price Choice Foodmarket / Jmn Deli",
       "address": "1851 NE 2ND AVE, Miami, FL 33132",
       "county": "Miami-Dade",
@@ -6575,7 +5825,7 @@
       ]
     },
     {
-      "id": 220,
+      "id": 195,
       "name": "La Playa Grill",
       "address": "9698 SW 328 ST, Homestead, FL 33033",
       "county": "Miami-Dade",
@@ -6605,7 +5855,7 @@
       ]
     },
     {
-      "id": 221,
+      "id": 196,
       "name": "Sancho Restaurant",
       "address": "13202 SW 8 ST, Miami, FL 33184",
       "county": "Miami-Dade",
@@ -6635,7 +5885,7 @@
       ]
     },
     {
-      "id": 222,
+      "id": 197,
       "name": "Amara At Paraiso",
       "address": "3101 NE 7TH AVENUE, Miami, FL 33137",
       "county": "Miami-Dade",
@@ -6665,67 +5915,7 @@
       ]
     },
     {
-      "id": 223,
-      "name": "Avo Miami",
-      "address": "5958 S DIXIE HWY STE B101, South Miami, FL 33143",
-      "county": "Miami-Dade",
-      "lat": 25.703153,
-      "lng": -80.290948,
-      "totalViolations": 15,
-      "hpViolations": 3,
-      "v36Count": 4,
-      "disposition": "Call Back - Admin. complaint recommended",
-      "priority": "WARM",
-      "license": "2335776",
-      "latest_inspection": "09/29/2026",
-      "outreach_hook": "15 violations + 4x ceiling/vent (V36) + 3 high-priority + call back - admin. complaint recommended",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 4x.",
-          "severity": "High Priority",
-          "date": "09/29/2026",
-          "disposition": "Call Back - Admin. complaint recommended"
-        },
-        {
-          "description": "3 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/29/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 224,
-      "name": "Sunny Side Cafe And Eatery",
-      "address": "7244  BISCAYNE BLVD, Miami, FL 33138",
-      "county": "Miami-Dade",
-      "lat": 25.841834,
-      "lng": -80.184434,
-      "totalViolations": 18,
-      "hpViolations": 2,
-      "v36Count": 1,
-      "disposition": "Warning Issued",
-      "priority": "WARM",
-      "license": "2336026",
-      "latest_inspection": "09/28/2026",
-      "outreach_hook": "18 violations + 1x ceiling/vent (V36) + 2 high-priority + warning issued",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": "Warning Issued"
-        },
-        {
-          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 225,
+      "id": 198,
       "name": "Loranas Caribbean And American Grill",
       "address": "19752 NW 27 AVE, Miami Gardens, FL 33056",
       "county": "Miami-Dade",
@@ -6755,7 +5945,7 @@
       ]
     },
     {
-      "id": 226,
+      "id": 199,
       "name": "La Cabrera",
       "address": "2895 MCFARLANE RD, Miami, FL 33133",
       "county": "Miami-Dade",
@@ -6785,7 +5975,7 @@
       ]
     },
     {
-      "id": 227,
+      "id": 200,
       "name": "Pummarola",
       "address": "1747 ALTON RD, Miami Beach, FL 33139",
       "county": "Miami-Dade",
@@ -6815,7 +6005,7 @@
       ]
     },
     {
-      "id": 228,
+      "id": 201,
       "name": "Brazil At Your Door",
       "address": "2344 NE 2 AVE, Miami, FL 33137",
       "county": "Miami-Dade",
@@ -6845,7 +6035,7 @@
       ]
     },
     {
-      "id": 229,
+      "id": 202,
       "name": "Cook Incubator Miami",
       "address": "5525 NW 2 AVE, Miami, FL 33127",
       "county": "Miami-Dade",
@@ -6875,7 +6065,7 @@
       ]
     },
     {
-      "id": 230,
+      "id": 203,
       "name": "Sweet Paris Creperie And Cafe",
       "address": "851 NE 1 AVE STE 105, Miami, FL 33132",
       "county": "Miami-Dade",
@@ -6905,7 +6095,7 @@
       ]
     },
     {
-      "id": 231,
+      "id": 204,
       "name": "Macondo Coffee Roasters Pinecrest",
       "address": "13101 SW 89 PL #109, Miami, FL 33176",
       "county": "Miami-Dade",
@@ -6935,7 +6125,7 @@
       ]
     },
     {
-      "id": 232,
+      "id": 205,
       "name": "Mantra Fine Indian Cuisine",
       "address": "15953 PINES BLVD, Pembroke Pines, FL 33027",
       "county": "Broward",
@@ -6965,7 +6155,7 @@
       ]
     },
     {
-      "id": 233,
+      "id": 206,
       "name": "Woodlands Express",
       "address": "4816 N UNIVERSITY DR, Lauderhill, FL 33351",
       "county": "Broward",
@@ -6995,7 +6185,7 @@
       ]
     },
     {
-      "id": 234,
+      "id": 207,
       "name": "The Dutchpot Jamaican Restaurant",
       "address": "7468 W COMMERCIAL BLVD, Lauderhill, FL 33319",
       "county": "Broward",
@@ -7025,7 +6215,7 @@
       ]
     },
     {
-      "id": 235,
+      "id": 208,
       "name": "Dixie Fried Chicken",
       "address": "133  DR MARTIN LUTHER KING JR BLVD , W, Belle Glade, FL 33430",
       "county": "Palm Beach",
@@ -7055,7 +6245,7 @@
       ]
     },
     {
-      "id": 236,
+      "id": 209,
       "name": "Le Bistro Llc",
       "address": "9846  SANDALFOOT BLVD, Boca Raton, FL 33428",
       "county": "Palm Beach",
@@ -7085,7 +6275,7 @@
       ]
     },
     {
-      "id": 237,
+      "id": 210,
       "name": "China Spring",
       "address": "22779 SR 7, Boca Raton, FL 33428",
       "county": "Palm Beach",
@@ -7115,7 +6305,7 @@
       ]
     },
     {
-      "id": 238,
+      "id": 211,
       "name": "Jimmy'S East Side Diner",
       "address": "7201 BISCAYNE BLVD, Miami, FL 33138",
       "county": "Miami-Dade",
@@ -7145,7 +6335,7 @@
       ]
     },
     {
-      "id": 239,
+      "id": 212,
       "name": "Mcdonald'S Corp",
       "address": "1660 W 68 ST, Hialeah, FL 330144435",
       "county": "Miami-Dade",
@@ -7175,7 +6365,7 @@
       ]
     },
     {
-      "id": 240,
+      "id": 213,
       "name": "Two Brothers Pizzeria & Restaurant",
       "address": "13740 SW 84 ST, Miami, FL 33183",
       "county": "Miami-Dade",
@@ -7205,7 +6395,7 @@
       ]
     },
     {
-      "id": 241,
+      "id": 214,
       "name": "Pita Grill & Market, Inc.",
       "address": "13854 88TH ST, Miami, FL 33186",
       "county": "Miami-Dade",
@@ -7235,7 +6425,7 @@
       ]
     },
     {
-      "id": 242,
+      "id": 215,
       "name": "Kuba Cabana Bayside",
       "address": "401 BISCAYNE BLVD STE S102, Miami, FL 33132",
       "county": "Miami-Dade",
@@ -7265,7 +6455,7 @@
       ]
     },
     {
-      "id": 243,
+      "id": 216,
       "name": "Zh Tasty",
       "address": "2360 W 68 ST STE 121, Hialeah, FL 33016",
       "county": "Miami-Dade",
@@ -7295,7 +6485,7 @@
       ]
     },
     {
-      "id": 244,
+      "id": 217,
       "name": "Hammocks Grill",
       "address": "14617 SW 104 ST, Miami, FL 33186",
       "county": "Miami-Dade",
@@ -7325,7 +6515,7 @@
       ]
     },
     {
-      "id": 245,
+      "id": 218,
       "name": "Dr Limon Ceviche Bar",
       "address": "13766 SW 84 ST, Miami, FL 33183",
       "county": "Miami-Dade",
@@ -7355,7 +6545,7 @@
       ]
     },
     {
-      "id": 246,
+      "id": 219,
       "name": "Cafe Chung King",
       "address": "1250 NW 54TH STREET, Miami, FL 33142",
       "county": "Miami-Dade",
@@ -7385,7 +6575,7 @@
       ]
     },
     {
-      "id": 247,
+      "id": 220,
       "name": "The Grove",
       "address": "2201 COLLINS AVE, Miami Beach, FL 33139",
       "county": "Miami-Dade",
@@ -7415,7 +6605,37 @@
       ]
     },
     {
-      "id": 248,
+      "id": 221,
+      "name": "Tejas De Honduras",
+      "address": "19200 SW 106 AVE #8, Cutler Bay, FL 33157",
+      "county": "Miami-Dade",
+      "lat": 25.58883,
+      "lng": -80.363885,
+      "totalViolations": 11,
+      "hpViolations": 4,
+      "v36Count": 2,
+      "disposition": "Warning Issued",
+      "priority": "WARM",
+      "license": "2332354",
+      "latest_inspection": "11/24/2026",
+      "outreach_hook": "11 violations + 2x ceiling/vent (V36) + 4 high-priority + warning issued",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
+          "severity": "High Priority",
+          "date": "11/24/2026",
+          "disposition": "Warning Issued"
+        },
+        {
+          "description": "4 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/24/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 222,
       "name": "Noahs Meditterano",
       "address": "3470 N MIAMI AVE, Miami, FL 33127",
       "county": "Miami-Dade",
@@ -7445,7 +6665,7 @@
       ]
     },
     {
-      "id": 249,
+      "id": 223,
       "name": "Verde",
       "address": "1103 BISCAYNE BLVD, Miami, FL 33132",
       "county": "Miami-Dade",
@@ -7475,7 +6695,7 @@
       ]
     },
     {
-      "id": 250,
+      "id": 224,
       "name": "Nami Nori",
       "address": "156 NE 41 ST, Miami, FL 33137",
       "county": "Miami-Dade",
@@ -7505,7 +6725,7 @@
       ]
     },
     {
-      "id": 251,
+      "id": 225,
       "name": "Los Tortolitos Bakery Ii Corp",
       "address": "1541 SE 12 AVE STE 10-11, Homestead, FL 33034",
       "county": "Miami-Dade",
@@ -7535,7 +6755,7 @@
       ]
     },
     {
-      "id": 252,
+      "id": 226,
       "name": "Mae'S Room /Drinking Pig/Chuggies",
       "address": "3444 MAIN HWY STE 16, Miami, FL 33133",
       "county": "Miami-Dade",
@@ -7565,7 +6785,7 @@
       ]
     },
     {
-      "id": 253,
+      "id": 227,
       "name": "Catfish Deweys",
       "address": "4003 N ANDREWS AVE, Oakland Park, FL 33309-5241",
       "county": "Broward",
@@ -7595,7 +6815,7 @@
       ]
     },
     {
-      "id": 254,
+      "id": 228,
       "name": "The Breakfast Club & Grill",
       "address": "2335 NE 5TH AVE, Pompano Beach, FL 33064",
       "county": "Broward",
@@ -7625,7 +6845,7 @@
       ]
     },
     {
-      "id": 255,
+      "id": 229,
       "name": "Mr Q Crab House",
       "address": "2321 N SR 7, Hollywood, FL 33021",
       "county": "Broward",
@@ -7655,7 +6875,7 @@
       ]
     },
     {
-      "id": 256,
+      "id": 230,
       "name": "One Italian Grill",
       "address": "1342 SW 160 AVE, Sunrise, FL 33326",
       "county": "Broward",
@@ -7685,7 +6905,7 @@
       ]
     },
     {
-      "id": 257,
+      "id": 231,
       "name": "Kendall Kafe",
       "address": "7658 N NOB HILL RD, Tamarac, FL 33321-1843",
       "county": "Broward",
@@ -7715,37 +6935,7 @@
       ]
     },
     {
-      "id": 258,
-      "name": "Original Pancake House",
-      "address": "10599 W ATLANTIC BLVD, Pompano Beach, FL 33071",
-      "county": "Broward",
-      "lat": 26.24087,
-      "lng": -80.267038,
-      "totalViolations": 14,
-      "hpViolations": 3,
-      "v36Count": 1,
-      "disposition": "Warning Issued",
-      "priority": "WARM",
-      "license": "1621947",
-      "latest_inspection": "09/28/2026",
-      "outreach_hook": "14 violations + 1x ceiling/vent (V36) + 3 high-priority + warning issued",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": "Warning Issued"
-        },
-        {
-          "description": "3 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/28/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 259,
+      "id": 232,
       "name": "Firebirds Wood Fired Grill",
       "address": "304 SW 145 AVE STE 101, Pembroke Pines, FL 33027",
       "county": "Broward",
@@ -7775,7 +6965,7 @@
       ]
     },
     {
-      "id": 260,
+      "id": 233,
       "name": "R & R Trinity Restaurant Llc",
       "address": "4380 NW 31 AVE, Oakland Park, FL 33309",
       "county": "Broward",
@@ -7805,7 +6995,7 @@
       ]
     },
     {
-      "id": 261,
+      "id": 234,
       "name": "Pearl Of The Island Restaurant & Lounge",
       "address": "1832 HARRISON ST, Hollywood, FL 33020",
       "county": "Broward",
@@ -7835,7 +7025,7 @@
       ]
     },
     {
-      "id": 262,
+      "id": 235,
       "name": "Ihop #36-209",
       "address": "10050 CALLE COMERCIO, Boca Raton, FL 33428",
       "county": "Palm Beach",
@@ -7865,7 +7055,7 @@
       ]
     },
     {
-      "id": 263,
+      "id": 236,
       "name": "Duffy'S Sport Grill",
       "address": "20465 S STATE RD 7, Boca Raton, FL 33498",
       "county": "Palm Beach",
@@ -7895,37 +7085,7 @@
       ]
     },
     {
-      "id": 264,
-      "name": "First Wok",
-      "address": "4801 S MILITARY TRL, Greenacres, FL 33463",
-      "county": "Palm Beach",
-      "lat": 26.607033,
-      "lng": -80.11416,
-      "totalViolations": 11,
-      "hpViolations": 4,
-      "v36Count": 1,
-      "disposition": "Inspection Completed - No Further Action",
-      "priority": "WARM",
-      "license": "6019310",
-      "latest_inspection": "09/25/2026",
-      "outreach_hook": "11 violations + 1x ceiling/vent (V36) + 4 high-priority + inspection completed - no further action",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
-          "severity": "High Priority",
-          "date": "09/25/2026",
-          "disposition": "Inspection Completed - No Further Action"
-        },
-        {
-          "description": "4 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/25/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 265,
+      "id": 237,
       "name": "Sandbar Grill",
       "address": "3426 MAIN HWY, Miami, FL 33133",
       "county": "Miami-Dade",
@@ -7955,7 +7115,7 @@
       ]
     },
     {
-      "id": 266,
+      "id": 238,
       "name": "Pamela'S Restaurant",
       "address": "8469 BIRD RD, Miami, FL 33155",
       "county": "Miami-Dade",
@@ -7985,7 +7145,37 @@
       ]
     },
     {
-      "id": 267,
+      "id": 239,
+      "name": "Choripan Cafeteria",
+      "address": "4546 SW 74 AVE, Miami, FL 33155",
+      "county": "Miami-Dade",
+      "lat": 25.727769,
+      "lng": -80.314934,
+      "totalViolations": 13,
+      "hpViolations": 3,
+      "v36Count": 2,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2315937",
+      "latest_inspection": "11/24/2026",
+      "outreach_hook": "13 violations + 2x ceiling/vent (V36) + 3 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
+          "severity": "High Priority",
+          "date": "11/24/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "3 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/24/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 240,
       "name": "Moshi Moshi",
       "address": "7232 BISCAYNE BLVD, Miami, FL 33138",
       "county": "Miami-Dade",
@@ -8015,7 +7205,37 @@
       ]
     },
     {
-      "id": 268,
+      "id": 241,
+      "name": "Pomodoros Pizza",
+      "address": "3737 NE 163 ST, North Miami Beach, FL 33160",
+      "county": "Miami-Dade",
+      "lat": 25.92959,
+      "lng": -80.133512,
+      "totalViolations": 16,
+      "hpViolations": 2,
+      "v36Count": 2,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2320591",
+      "latest_inspection": "11/23/2026",
+      "outreach_hook": "16 violations + 2x ceiling/vent (V36) + 2 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
+          "severity": "High Priority",
+          "date": "11/23/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/23/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 242,
       "name": "The Garden On 78 St Restaurant",
       "address": "197 NE 78 ST, Miami, FL 33138",
       "county": "Miami-Dade",
@@ -8045,7 +7265,37 @@
       ]
     },
     {
-      "id": 269,
+      "id": 243,
+      "name": "Canton Rose Chinese Restaurant",
+      "address": "4038 SW 67 AVE, Miami, FL 33155",
+      "county": "Miami-Dade",
+      "lat": 25.732404,
+      "lng": -80.302901,
+      "totalViolations": 19,
+      "hpViolations": 1,
+      "v36Count": 3,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2321953",
+      "latest_inspection": "11/23/2026",
+      "outreach_hook": "19 violations + 3x ceiling/vent (V36) + 1 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 3x.",
+          "severity": "High Priority",
+          "date": "11/23/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "1 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/23/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 244,
       "name": "Havana Beach",
       "address": "740 OCEAN DRIVE, Miami Beach, FL 33139",
       "county": "Miami-Dade",
@@ -8069,7 +7319,7 @@
       ]
     },
     {
-      "id": 270,
+      "id": 245,
       "name": "Aromas Del Peru",
       "address": "13823 SW 88 ST, Miami, FL 33186",
       "county": "Miami-Dade",
@@ -8099,7 +7349,7 @@
       ]
     },
     {
-      "id": 271,
+      "id": 246,
       "name": "El Encuentro Restaurant",
       "address": "3511 NW 17 AVE, Miami, FL 33142",
       "county": "Miami-Dade",
@@ -8129,7 +7379,7 @@
       ]
     },
     {
-      "id": 272,
+      "id": 247,
       "name": "La Esencia Latin Cuisine",
       "address": "6944 COLLINS AVE, Miami Beach, FL 33141",
       "county": "Miami-Dade",
@@ -8159,7 +7409,37 @@
       ]
     },
     {
-      "id": 273,
+      "id": 248,
+      "name": "Casavana Cuban Cuisine",
+      "address": "2814 NE 8 ST, Homestead, FL 33030",
+      "county": "Miami-Dade",
+      "lat": 25.47732,
+      "lng": -80.450899,
+      "totalViolations": 19,
+      "hpViolations": 1,
+      "v36Count": 4,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2331545",
+      "latest_inspection": "11/23/2026",
+      "outreach_hook": "19 violations + 4x ceiling/vent (V36) + 1 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 4x.",
+          "severity": "High Priority",
+          "date": "11/23/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "1 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/23/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 249,
       "name": "La Griglia",
       "address": "11402 NW 41 ST #106, Doral, FL 33178",
       "county": "Miami-Dade",
@@ -8189,7 +7469,7 @@
       ]
     },
     {
-      "id": 274,
+      "id": 250,
       "name": "Street Bar",
       "address": "9561 HARDING AVE, Surfside, FL 33154",
       "county": "Miami-Dade",
@@ -8219,7 +7499,7 @@
       ]
     },
     {
-      "id": 275,
+      "id": 251,
       "name": "King Chef",
       "address": "1 WESTWARD DR BAY #3, Miami, FL 33166",
       "county": "Miami-Dade",
@@ -8249,37 +7529,7 @@
       ]
     },
     {
-      "id": 276,
-      "name": "Piccola Pizzeria Pinecrest",
-      "address": "11421 S DIXIE HWY, Pinecrest, FL 33156",
-      "county": "Miami-Dade",
-      "lat": 25.66491,
-      "lng": -80.324253,
-      "totalViolations": 19,
-      "hpViolations": 1,
-      "v36Count": 5,
-      "disposition": "Call Back - Extension given, pending",
-      "priority": "WARM",
-      "license": "2334096",
-      "latest_inspection": "09/24/2026",
-      "outreach_hook": "19 violations + 5x ceiling/vent (V36) + 1 high-priority + call back - extension given, pending",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 5x.",
-          "severity": "High Priority",
-          "date": "09/24/2026",
-          "disposition": "Call Back - Extension given, pending"
-        },
-        {
-          "description": "1 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/24/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 277,
+      "id": 252,
       "name": "Rolling Waves Brewing & Distillery",
       "address": "10400 NW 33 ST STE 150, Doral, FL 33172",
       "county": "Miami-Dade",
@@ -8309,7 +7559,7 @@
       ]
     },
     {
-      "id": 278,
+      "id": 253,
       "name": "Fulano",
       "address": "328 CRANDON BLVD UNIT 117, Key Biscayne, FL 33149",
       "county": "Miami-Dade",
@@ -8339,7 +7589,7 @@
       ]
     },
     {
-      "id": 279,
+      "id": 254,
       "name": "Bondi Sushi",
       "address": "3409 NE 1 AVE, Miami, FL 33137",
       "county": "Miami-Dade",
@@ -8369,37 +7619,7 @@
       ]
     },
     {
-      "id": 280,
-      "name": "Bagel Emporium And Grille",
-      "address": "225 ALTARA AVE, Coral Gables, FL 33146",
-      "county": "Miami-Dade",
-      "lat": 25.733236,
-      "lng": -80.259213,
-      "totalViolations": 16,
-      "hpViolations": 2,
-      "v36Count": 1,
-      "disposition": "Inspection Completed - No Further Action",
-      "priority": "WARM",
-      "license": "2338569",
-      "latest_inspection": "09/29/2026",
-      "outreach_hook": "16 violations + 1x ceiling/vent (V36) + 2 high-priority + inspection completed - no further action",
-      "violations": [
-        {
-          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
-          "severity": "High Priority",
-          "date": "09/29/2026",
-          "disposition": "Inspection Completed - No Further Action"
-        },
-        {
-          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
-          "severity": "High Priority",
-          "date": "09/29/2026",
-          "disposition": ""
-        }
-      ]
-    },
-    {
-      "id": 281,
+      "id": 255,
       "name": "Vita Italian Restaurant",
       "address": "10014 GRIFFIN RD, Fort Lauderdale, FL 33328",
       "county": "Broward",
@@ -8429,7 +7649,7 @@
       ]
     },
     {
-      "id": 282,
+      "id": 256,
       "name": "Old Heidelberg",
       "address": "900 SR 84, Fort Lauderdale, FL 33315",
       "county": "Broward",
@@ -8459,7 +7679,7 @@
       ]
     },
     {
-      "id": 283,
+      "id": 257,
       "name": "Taco Bell # 134",
       "address": "3500 W BROWARD BLVD, Fort Lauderdale, FL 33312",
       "county": "Broward",
@@ -8489,7 +7709,7 @@
       ]
     },
     {
-      "id": 284,
+      "id": 258,
       "name": "Brunia'S Caribbean Take Out Restaurant",
       "address": "3630 N SR 7, Fort Lauderdale, FL 33319",
       "county": "Broward",
@@ -8519,7 +7739,7 @@
       ]
     },
     {
-      "id": 285,
+      "id": 259,
       "name": "Las Vegas Restaurant",
       "address": "2810 STIRLING RD, Hollywood, FL 33020",
       "county": "Broward",
@@ -8549,7 +7769,7 @@
       ]
     },
     {
-      "id": 286,
+      "id": 260,
       "name": "Panera Bread #4713",
       "address": "2955 SW 160 AVE, Miramar, FL 33027",
       "county": "Broward",
@@ -8579,7 +7799,7 @@
       ]
     },
     {
-      "id": 287,
+      "id": 261,
       "name": "Pincho",
       "address": "133 NW 136 AVE B100, Sunrise, FL 33325",
       "county": "Broward",
@@ -8609,7 +7829,7 @@
       ]
     },
     {
-      "id": 288,
+      "id": 262,
       "name": "545 Degrees Banh Mi Cafe",
       "address": "6461 STIRLING RD, Davie, FL 33314",
       "county": "Broward",
@@ -8639,7 +7859,7 @@
       ]
     },
     {
-      "id": 289,
+      "id": 263,
       "name": "Thai Lotus Restaurant",
       "address": "201 N US HWY 1 STE C4, Jupiter, FL 33477",
       "county": "Palm Beach",
@@ -8669,7 +7889,7 @@
       ]
     },
     {
-      "id": 290,
+      "id": 264,
       "name": "818 Heat / 818 Bar And Grill",
       "address": "7860 GLADES RD  STE 120-130, Boca Raton, FL 33434",
       "county": "Palm Beach",
@@ -8699,7 +7919,7 @@
       ]
     },
     {
-      "id": 291,
+      "id": 265,
       "name": "Embarcadero 41",
       "address": "8188 GLADES RD, Boca Raton, FL 33434",
       "county": "Palm Beach",
@@ -8729,7 +7949,7 @@
       ]
     },
     {
-      "id": 292,
+      "id": 266,
       "name": "Canton Palace Chinese Restaurant",
       "address": "7980 SW 8 ST, Miami, FL 33144",
       "county": "Miami-Dade",
@@ -8754,6 +7974,810 @@
           "description": "3 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
           "severity": "High Priority",
           "date": "10/21/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 267,
+      "name": "Casablanca Seafood Bar & Grill",
+      "address": "400 NW NORTH RIVER DRIVE, Miami, FL 33128",
+      "county": "Miami-Dade",
+      "lat": 25.777596,
+      "lng": -80.203602,
+      "totalViolations": 15,
+      "hpViolations": 2,
+      "v36Count": 1,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2318244",
+      "latest_inspection": "10/12/2026",
+      "outreach_hook": "15 violations + 1x ceiling/vent (V36) + 2 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
+          "severity": "High Priority",
+          "date": "10/12/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "10/12/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 268,
+      "name": "Bahama Fish Market",
+      "address": "7202 SW 8 ST, Miami, FL 33172",
+      "county": "Miami-Dade",
+      "lat": 25.762769,
+      "lng": -80.311961,
+      "totalViolations": 18,
+      "hpViolations": 1,
+      "v36Count": 3,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2318370",
+      "latest_inspection": "10/30/2026",
+      "outreach_hook": "18 violations + 3x ceiling/vent (V36) + 1 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 3x.",
+          "severity": "High Priority",
+          "date": "10/30/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "1 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "10/30/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 269,
+      "name": "Fritanga La Chavala",
+      "address": "10404 W FLAGLER ST 9, Miami, FL 33174",
+      "county": "Miami-Dade",
+      "lat": 25.768573,
+      "lng": -80.365059,
+      "totalViolations": 9,
+      "hpViolations": 4,
+      "v36Count": 1,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2319864",
+      "latest_inspection": "10/06/2026",
+      "outreach_hook": "9 violations + 1x ceiling/vent (V36) + 4 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
+          "severity": "High Priority",
+          "date": "10/06/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "4 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "10/06/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 270,
+      "name": "Cafe Villa Clara Of Kendall",
+      "address": "10523 SW 109TH COURT, Miami, FL 33176-3308",
+      "county": "Miami-Dade",
+      "lat": 25.671168,
+      "lng": -80.372714,
+      "totalViolations": 9,
+      "hpViolations": 4,
+      "v36Count": 1,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2323101",
+      "latest_inspection": "10/19/2026",
+      "outreach_hook": "9 violations + 1x ceiling/vent (V36) + 4 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
+          "severity": "High Priority",
+          "date": "10/19/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "4 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "10/19/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 271,
+      "name": "Umami",
+      "address": "1400 NW 87 AVE, Miami, FL 33172",
+      "county": "Miami-Dade",
+      "lat": 25.785597,
+      "lng": -80.336753,
+      "totalViolations": 21,
+      "hpViolations": 0,
+      "v36Count": 4,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2326950",
+      "latest_inspection": "10/26/2026",
+      "outreach_hook": "21 violations + 4x ceiling/vent (V36) + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 4x.",
+          "severity": "High Priority",
+          "date": "10/26/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        }
+      ]
+    },
+    {
+      "id": 272,
+      "name": "Peking House",
+      "address": "899 N HOMESTEAD BLVD, Homestead, FL 33030",
+      "county": "Miami-Dade",
+      "lat": 25.477788,
+      "lng": -80.464769,
+      "totalViolations": 15,
+      "hpViolations": 2,
+      "v36Count": 3,
+      "disposition": "Call Back - Admin. complaint recommended",
+      "priority": "WARM",
+      "license": "2327553",
+      "latest_inspection": "11/13/2026",
+      "outreach_hook": "15 violations + 3x ceiling/vent (V36) + 2 high-priority + call back - admin. complaint recommended",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 3x.",
+          "severity": "High Priority",
+          "date": "11/13/2026",
+          "disposition": "Call Back - Admin. complaint recommended"
+        },
+        {
+          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/13/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 273,
+      "name": "Churros Manolo",
+      "address": "7300 COLLINS AVE, Miami Beach, FL 33141",
+      "county": "Miami-Dade",
+      "lat": 25.858509,
+      "lng": -80.120995,
+      "totalViolations": 15,
+      "hpViolations": 2,
+      "v36Count": 1,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2330500",
+      "latest_inspection": "10/16/2026",
+      "outreach_hook": "15 violations + 1x ceiling/vent (V36) + 2 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
+          "severity": "High Priority",
+          "date": "10/16/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "10/16/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 274,
+      "name": "Havana 42 Cuban Cuisine Corp",
+      "address": "10505 NW 112 AVE UNIT 4, Miami, FL 33178",
+      "county": "Miami-Dade",
+      "lat": 25.868399,
+      "lng": -80.37912,
+      "totalViolations": 15,
+      "hpViolations": 2,
+      "v36Count": 1,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2330716",
+      "latest_inspection": "11/23/2026",
+      "outreach_hook": "15 violations + 1x ceiling/vent (V36) + 2 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
+          "severity": "High Priority",
+          "date": "11/23/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/23/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 275,
+      "name": "Le Pain Quotidien",
+      "address": "3425  MAIN HWY, Coconut Grove, FL 33133",
+      "county": "Miami-Dade",
+      "lat": 25.727471,
+      "lng": -80.242835,
+      "totalViolations": 15,
+      "hpViolations": 2,
+      "v36Count": 2,
+      "disposition": "Warning Issued",
+      "priority": "WARM",
+      "license": "2331605",
+      "latest_inspection": "10/16/2026",
+      "outreach_hook": "15 violations + 2x ceiling/vent (V36) + 2 high-priority + warning issued",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
+          "severity": "High Priority",
+          "date": "10/16/2026",
+          "disposition": "Warning Issued"
+        },
+        {
+          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "10/16/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 276,
+      "name": "Joey'S Wynwood Cafe",
+      "address": "2506 NW 2 AVE, Miami, FL 33127",
+      "county": "Miami-Dade",
+      "lat": 25.800825,
+      "lng": -80.199162,
+      "totalViolations": 15,
+      "hpViolations": 2,
+      "v36Count": 2,
+      "disposition": "Warning Issued",
+      "priority": "WARM",
+      "license": "2332083",
+      "latest_inspection": "11/02/2026",
+      "outreach_hook": "15 violations + 2x ceiling/vent (V36) + 2 high-priority + warning issued",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
+          "severity": "High Priority",
+          "date": "11/02/2026",
+          "disposition": "Warning Issued"
+        },
+        {
+          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/02/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 277,
+      "name": "Fiorito",
+      "address": "5555 NE 2 AVE, Miami, FL 33137",
+      "county": "Miami-Dade",
+      "lat": 25.826825,
+      "lng": -80.191863,
+      "totalViolations": 18,
+      "hpViolations": 1,
+      "v36Count": 2,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2332179",
+      "latest_inspection": "11/05/2026",
+      "outreach_hook": "18 violations + 2x ceiling/vent (V36) + 1 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
+          "severity": "High Priority",
+          "date": "11/05/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "1 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/05/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 278,
+      "name": "Sabor A Peru",
+      "address": "2927 BICAYNE BLVD, Miami, FL 33137",
+      "county": "Miami-Dade",
+      "lat": 25.804589,
+      "lng": -80.189306,
+      "totalViolations": 15,
+      "hpViolations": 2,
+      "v36Count": 2,
+      "disposition": "Call Back - Admin. complaint recommended",
+      "priority": "WARM",
+      "license": "2333205",
+      "latest_inspection": "10/12/2026",
+      "outreach_hook": "15 violations + 2x ceiling/vent (V36) + 2 high-priority + call back - admin. complaint recommended",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
+          "severity": "High Priority",
+          "date": "10/12/2026",
+          "disposition": "Call Back - Admin. complaint recommended"
+        },
+        {
+          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "10/12/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 279,
+      "name": "Coqui Is Here By Taytas",
+      "address": "800 N FLAGLER AVE STE 1, Homestead, FL 33030",
+      "county": "Miami-Dade",
+      "lat": 25.4773,
+      "lng": -80.468738,
+      "totalViolations": 9,
+      "hpViolations": 4,
+      "v36Count": 2,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2333843",
+      "latest_inspection": "10/14/2026",
+      "outreach_hook": "9 violations + 2x ceiling/vent (V36) + 4 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
+          "severity": "High Priority",
+          "date": "10/14/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "4 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "10/14/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 280,
+      "name": "The Daydrift",
+      "address": "2216 PARK AVE, Miami Beach, FL 33139",
+      "county": "Miami-Dade",
+      "lat": 25.798633,
+      "lng": -80.130405,
+      "totalViolations": 15,
+      "hpViolations": 2,
+      "v36Count": 1,
+      "disposition": "Warning Issued",
+      "priority": "WARM",
+      "license": "2333846",
+      "latest_inspection": "10/27/2026",
+      "outreach_hook": "15 violations + 1x ceiling/vent (V36) + 2 high-priority + warning issued",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
+          "severity": "High Priority",
+          "date": "10/27/2026",
+          "disposition": "Warning Issued"
+        },
+        {
+          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "10/27/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 281,
+      "name": "Porto Alegre Brazilian Grill Restaurant",
+      "address": "795 E 8 AVE, Hialeah, FL 33010",
+      "county": "Miami-Dade",
+      "lat": 25.829512,
+      "lng": -80.265396,
+      "totalViolations": 9,
+      "hpViolations": 4,
+      "v36Count": 1,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2334323",
+      "latest_inspection": "11/18/2026",
+      "outreach_hook": "9 violations + 1x ceiling/vent (V36) + 4 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
+          "severity": "High Priority",
+          "date": "11/18/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "4 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/18/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 282,
+      "name": "Ziva Restaurant",
+      "address": "3252 NE 1 AVE STE 109, Miami, FL 33137",
+      "county": "Miami-Dade",
+      "lat": 25.807164,
+      "lng": -80.19304,
+      "totalViolations": 15,
+      "hpViolations": 2,
+      "v36Count": 1,
+      "disposition": "Warning Issued",
+      "priority": "WARM",
+      "license": "2334461",
+      "latest_inspection": "11/17/2026",
+      "outreach_hook": "15 violations + 1x ceiling/vent (V36) + 2 high-priority + warning issued",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
+          "severity": "High Priority",
+          "date": "11/17/2026",
+          "disposition": "Warning Issued"
+        },
+        {
+          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/17/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 283,
+      "name": "Nusr-Et Steakhouse",
+      "address": "999 BRICKELL AVE #103, Miami, FL 33133",
+      "county": "Miami-Dade",
+      "lat": 25.763987,
+      "lng": -80.191193,
+      "totalViolations": 15,
+      "hpViolations": 2,
+      "v36Count": 1,
+      "disposition": "Warning Issued",
+      "priority": "WARM",
+      "license": "2334620",
+      "latest_inspection": "10/21/2026",
+      "outreach_hook": "15 violations + 1x ceiling/vent (V36) + 2 high-priority + warning issued",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
+          "severity": "High Priority",
+          "date": "10/21/2026",
+          "disposition": "Warning Issued"
+        },
+        {
+          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "10/21/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 284,
+      "name": "Yoso Sushi",
+      "address": "5026 NE 2 AVE STE 310, Miami, FL 33137",
+      "county": "Miami-Dade",
+      "lat": 25.821742,
+      "lng": -80.191781,
+      "totalViolations": 12,
+      "hpViolations": 3,
+      "v36Count": 2,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2336561",
+      "latest_inspection": "11/04/2026",
+      "outreach_hook": "12 violations + 2x ceiling/vent (V36) + 3 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
+          "severity": "High Priority",
+          "date": "11/04/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "3 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/04/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 285,
+      "name": "Sushi Sake",
+      "address": "7301 MIAMI LAKES DR, Miami Lakes, FL 33014",
+      "county": "Miami-Dade",
+      "lat": 25.909989,
+      "lng": -80.31851,
+      "totalViolations": 9,
+      "hpViolations": 4,
+      "v36Count": 2,
+      "disposition": "Warning Issued",
+      "priority": "WARM",
+      "license": "2336645",
+      "latest_inspection": "10/26/2026",
+      "outreach_hook": "9 violations + 2x ceiling/vent (V36) + 4 high-priority + warning issued",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
+          "severity": "High Priority",
+          "date": "10/26/2026",
+          "disposition": "Warning Issued"
+        },
+        {
+          "description": "4 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "10/26/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 286,
+      "name": "Bombay Darbar Indian Restaurant",
+      "address": "8405 NW  53 ST STE E101, Doral, FL 33166",
+      "county": "Miami-Dade",
+      "lat": 25.81989,
+      "lng": -80.334682,
+      "totalViolations": 18,
+      "hpViolations": 1,
+      "v36Count": 3,
+      "disposition": "Warning Issued",
+      "priority": "WARM",
+      "license": "2336770",
+      "latest_inspection": "10/13/2026",
+      "outreach_hook": "18 violations + 3x ceiling/vent (V36) + 1 high-priority + warning issued",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 3x.",
+          "severity": "High Priority",
+          "date": "10/13/2026",
+          "disposition": "Warning Issued"
+        },
+        {
+          "description": "1 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "10/13/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 287,
+      "name": "Doya",
+      "address": "347 NW 24TH ST, Miami, FL 33127",
+      "county": "Miami-Dade",
+      "lat": 25.800107,
+      "lng": -80.201041,
+      "totalViolations": 12,
+      "hpViolations": 3,
+      "v36Count": 2,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "2336853",
+      "latest_inspection": "10/08/2026",
+      "outreach_hook": "12 violations + 2x ceiling/vent (V36) + 3 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC). Cited 2x.",
+          "severity": "High Priority",
+          "date": "10/08/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "3 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "10/08/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 288,
+      "name": "Hot Off De Grill",
+      "address": "17085 PINES BLVD, Pembroke Pines, FL 33027",
+      "county": "Broward",
+      "lat": 26.007798,
+      "lng": -80.367015,
+      "totalViolations": 9,
+      "hpViolations": 4,
+      "v36Count": 1,
+      "disposition": "Warning Issued",
+      "priority": "WARM",
+      "license": "1617882",
+      "latest_inspection": "11/17/2026",
+      "outreach_hook": "9 violations + 1x ceiling/vent (V36) + 4 high-priority + warning issued",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
+          "severity": "High Priority",
+          "date": "11/17/2026",
+          "disposition": "Warning Issued"
+        },
+        {
+          "description": "4 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/17/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 289,
+      "name": "Asian Buffet & Grill",
+      "address": "2091 N UNIVERSITY DR, Sunrise, FL 33322",
+      "county": "Broward",
+      "lat": 26.151426,
+      "lng": -80.25727,
+      "totalViolations": 9,
+      "hpViolations": 4,
+      "v36Count": 1,
+      "disposition": "Administrative complaint recommended",
+      "priority": "HOT",
+      "license": "1619968",
+      "latest_inspection": "10/27/2026",
+      "outreach_hook": "9 violations + 1x ceiling/vent (V36) + 4 high-priority + administrative complaint recommended",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
+          "severity": "High Priority",
+          "date": "10/27/2026",
+          "disposition": "Administrative complaint recommended"
+        },
+        {
+          "description": "4 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "10/27/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 290,
+      "name": "Parkland Bagels",
+      "address": "7111 W ST RD 7, Parkland, FL 33076",
+      "county": "Broward",
+      "lat": 26.319167,
+      "lng": -80.202798,
+      "totalViolations": 15,
+      "hpViolations": 2,
+      "v36Count": 1,
+      "disposition": "Inspection Completed - No Further Action",
+      "priority": "WARM",
+      "license": "1623404",
+      "latest_inspection": "10/01/2026",
+      "outreach_hook": "15 violations + 1x ceiling/vent (V36) + 2 high-priority + inspection completed - no further action",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
+          "severity": "High Priority",
+          "date": "10/01/2026",
+          "disposition": "Inspection Completed - No Further Action"
+        },
+        {
+          "description": "2 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "10/01/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 291,
+      "name": "The Mughal",
+      "address": "2100 N UNIVERSITY DR, Pembroke Pines, FL 33024",
+      "county": "Broward",
+      "lat": 26.027285,
+      "lng": -80.248959,
+      "totalViolations": 9,
+      "hpViolations": 4,
+      "v36Count": 1,
+      "disposition": "Administrative complaint recommended",
+      "priority": "HOT",
+      "license": "1623703",
+      "latest_inspection": "11/02/2026",
+      "outreach_hook": "9 violations + 1x ceiling/vent (V36) + 4 high-priority + administrative complaint recommended",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
+          "severity": "High Priority",
+          "date": "11/02/2026",
+          "disposition": "Administrative complaint recommended"
+        },
+        {
+          "description": "4 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/02/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 292,
+      "name": "Kouyou Buffet",
+      "address": "8000 W SAMPLE ROAD, Margate, FL 33065",
+      "county": "Broward",
+      "lat": 26.272071,
+      "lng": -80.232698,
+      "totalViolations": 12,
+      "hpViolations": 3,
+      "v36Count": 1,
+      "disposition": "Warning Issued",
+      "priority": "WARM",
+      "license": "1624898",
+      "latest_inspection": "11/16/2026",
+      "outreach_hook": "12 violations + 1x ceiling/vent (V36) + 3 high-priority + warning issued",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
+          "severity": "High Priority",
+          "date": "11/16/2026",
+          "disposition": "Warning Issued"
+        },
+        {
+          "description": "3 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "11/16/2026",
+          "disposition": ""
+        }
+      ]
+    },
+    {
+      "id": 293,
+      "name": "Deerfield Dandee",
+      "address": "1422 S FEDERAL HWY, Deerfield Beach, FL 33441",
+      "county": "Broward",
+      "lat": 26.300747,
+      "lng": -80.093449,
+      "totalViolations": 12,
+      "hpViolations": 3,
+      "v36Count": 1,
+      "disposition": "Administrative complaint recommended",
+      "priority": "HOT",
+      "license": "1625970",
+      "latest_inspection": "10/29/2026",
+      "outreach_hook": "12 violations + 1x ceiling/vent (V36) + 3 high-priority + administrative complaint recommended",
+      "violations": [
+        {
+          "description": "Violation 36 — Floors, walls, ceilings & attached equipment not properly constructed/clean, or rooms/equipment not properly vented (ceiling tiles, vent covers, exhaust/HVAC).",
+          "severity": "High Priority",
+          "date": "10/29/2026",
+          "disposition": "Administrative complaint recommended"
+        },
+        {
+          "description": "3 high-priority violation(s) cited — items requiring immediate corrective action per DBPR standards.",
+          "severity": "High Priority",
+          "date": "10/29/2026",
           "disposition": ""
         }
       ]
